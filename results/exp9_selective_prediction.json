@@ -1,0 +1,1406 @@
+{
+  "curves": [
+    {
+      "score": "mean_evidence",
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "mean_evidence",
+      "threshold": 0.05,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "mean_evidence",
+      "threshold": 0.1,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "mean_evidence",
+      "threshold": 0.15,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "mean_evidence",
+      "threshold": 0.2,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "mean_evidence",
+      "threshold": 0.25,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "mean_evidence",
+      "threshold": 0.3,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "mean_evidence",
+      "threshold": 0.35,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "mean_evidence",
+      "threshold": 0.4,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "mean_evidence",
+      "threshold": 0.45,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "mean_evidence",
+      "threshold": 0.5,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "mean_evidence",
+      "threshold": 0.55,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "mean_evidence",
+      "threshold": 0.6,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "mean_evidence",
+      "threshold": 0.65,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "mean_evidence",
+      "threshold": 0.7,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "mean_evidence",
+      "threshold": 0.75,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "mean_evidence",
+      "threshold": 0.8,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "mean_evidence",
+      "threshold": 0.85,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "mean_evidence",
+      "threshold": 0.9,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "mean_evidence",
+      "threshold": 0.95,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "mean_evidence",
+      "threshold": 1.0,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "edge_product",
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "edge_product",
+      "threshold": 0.05,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "edge_product",
+      "threshold": 0.1,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "edge_product",
+      "threshold": 0.15,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "edge_product",
+      "threshold": 0.2,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "edge_product",
+      "threshold": 0.25,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "edge_product",
+      "threshold": 0.3,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "edge_product",
+      "threshold": 0.35,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "edge_product",
+      "threshold": 0.4,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "edge_product",
+      "threshold": 0.45,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "edge_product",
+      "threshold": 0.5,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "edge_product",
+      "threshold": 0.55,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "edge_product",
+      "threshold": 0.6,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "edge_product",
+      "threshold": 0.65,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "edge_product",
+      "threshold": 0.7,
+      "coverage": 0.5833333333333334,
+      "accepted_count": 7,
+      "selective_accuracy": 0.42857142857142855,
+      "selective_risk": 0.5714285714285714,
+      "unsupported_rejection_rate": 0.5
+    },
+    {
+      "score": "edge_product",
+      "threshold": 0.75,
+      "coverage": 0.5,
+      "accepted_count": 6,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.5
+    },
+    {
+      "score": "edge_product",
+      "threshold": 0.8,
+      "coverage": 0.3333333333333333,
+      "accepted_count": 4,
+      "selective_accuracy": 0.25,
+      "selective_risk": 0.75,
+      "unsupported_rejection_rate": 0.625
+    },
+    {
+      "score": "edge_product",
+      "threshold": 0.85,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "edge_product",
+      "threshold": 0.9,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "edge_product",
+      "threshold": 0.95,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "edge_product",
+      "threshold": 1.0,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "depth_decay_090",
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "depth_decay_090",
+      "threshold": 0.05,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "depth_decay_090",
+      "threshold": 0.1,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "depth_decay_090",
+      "threshold": 0.15,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "depth_decay_090",
+      "threshold": 0.2,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "depth_decay_090",
+      "threshold": 0.25,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "depth_decay_090",
+      "threshold": 0.3,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "depth_decay_090",
+      "threshold": 0.35,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "depth_decay_090",
+      "threshold": 0.4,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "depth_decay_090",
+      "threshold": 0.45,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "depth_decay_090",
+      "threshold": 0.5,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "depth_decay_090",
+      "threshold": 0.55,
+      "coverage": 0.5,
+      "accepted_count": 6,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.5
+    },
+    {
+      "score": "depth_decay_090",
+      "threshold": 0.6,
+      "coverage": 0.5,
+      "accepted_count": 6,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.5
+    },
+    {
+      "score": "depth_decay_090",
+      "threshold": 0.65,
+      "coverage": 0.3333333333333333,
+      "accepted_count": 4,
+      "selective_accuracy": 0.5,
+      "selective_risk": 0.5,
+      "unsupported_rejection_rate": 0.75
+    },
+    {
+      "score": "depth_decay_090",
+      "threshold": 0.7,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "depth_decay_090",
+      "threshold": 0.75,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "depth_decay_090",
+      "threshold": 0.8,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "depth_decay_090",
+      "threshold": 0.85,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "depth_decay_090",
+      "threshold": 0.9,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "depth_decay_090",
+      "threshold": 0.95,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "depth_decay_090",
+      "threshold": 1.0,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "final_self_confidence",
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "final_self_confidence",
+      "threshold": 0.05,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "final_self_confidence",
+      "threshold": 0.1,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "final_self_confidence",
+      "threshold": 0.15,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "final_self_confidence",
+      "threshold": 0.2,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "final_self_confidence",
+      "threshold": 0.25,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "final_self_confidence",
+      "threshold": 0.3,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "final_self_confidence",
+      "threshold": 0.35,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "final_self_confidence",
+      "threshold": 0.4,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "final_self_confidence",
+      "threshold": 0.45,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "final_self_confidence",
+      "threshold": 0.5,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "final_self_confidence",
+      "threshold": 0.55,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "final_self_confidence",
+      "threshold": 0.6,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "final_self_confidence",
+      "threshold": 0.65,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "final_self_confidence",
+      "threshold": 0.7,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "final_self_confidence",
+      "threshold": 0.75,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "final_self_confidence",
+      "threshold": 0.8,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "final_self_confidence",
+      "threshold": 0.85,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "final_self_confidence",
+      "threshold": 0.9,
+      "coverage": 0.5,
+      "accepted_count": 6,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.5
+    },
+    {
+      "score": "final_self_confidence",
+      "threshold": 0.95,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "final_self_confidence",
+      "threshold": 1.0,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_calibrated_convex",
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "ecp_calibrated_convex",
+      "threshold": 0.05,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "ecp_calibrated_convex",
+      "threshold": 0.1,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "ecp_calibrated_convex",
+      "threshold": 0.15,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "ecp_calibrated_convex",
+      "threshold": 0.2,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "ecp_calibrated_convex",
+      "threshold": 0.25,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "ecp_calibrated_convex",
+      "threshold": 0.3,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "ecp_calibrated_convex",
+      "threshold": 0.35,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "ecp_calibrated_convex",
+      "threshold": 0.4,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "ecp_calibrated_convex",
+      "threshold": 0.45,
+      "coverage": 0.5,
+      "accepted_count": 6,
+      "selective_accuracy": 0.6666666666666666,
+      "selective_risk": 0.33333333333333337,
+      "unsupported_rejection_rate": 0.75
+    },
+    {
+      "score": "ecp_calibrated_convex",
+      "threshold": 0.5,
+      "coverage": 0.08333333333333333,
+      "accepted_count": 1,
+      "selective_accuracy": 1.0,
+      "selective_risk": 0.0,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_calibrated_convex",
+      "threshold": 0.55,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_calibrated_convex",
+      "threshold": 0.6,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_calibrated_convex",
+      "threshold": 0.65,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_calibrated_convex",
+      "threshold": 0.7,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_calibrated_convex",
+      "threshold": 0.75,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_calibrated_convex",
+      "threshold": 0.8,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_calibrated_convex",
+      "threshold": 0.85,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_calibrated_convex",
+      "threshold": 0.9,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_calibrated_convex",
+      "threshold": 0.95,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_calibrated_convex",
+      "threshold": 1.0,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_no_residue_convex",
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "ecp_no_residue_convex",
+      "threshold": 0.05,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "ecp_no_residue_convex",
+      "threshold": 0.1,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "ecp_no_residue_convex",
+      "threshold": 0.15,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "ecp_no_residue_convex",
+      "threshold": 0.2,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "ecp_no_residue_convex",
+      "threshold": 0.25,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "ecp_no_residue_convex",
+      "threshold": 0.3,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "ecp_no_residue_convex",
+      "threshold": 0.35,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "ecp_no_residue_convex",
+      "threshold": 0.4,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "ecp_no_residue_convex",
+      "threshold": 0.45,
+      "coverage": 0.5,
+      "accepted_count": 6,
+      "selective_accuracy": 0.6666666666666666,
+      "selective_risk": 0.33333333333333337,
+      "unsupported_rejection_rate": 0.75
+    },
+    {
+      "score": "ecp_no_residue_convex",
+      "threshold": 0.5,
+      "coverage": 0.08333333333333333,
+      "accepted_count": 1,
+      "selective_accuracy": 1.0,
+      "selective_risk": 0.0,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_no_residue_convex",
+      "threshold": 0.55,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_no_residue_convex",
+      "threshold": 0.6,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_no_residue_convex",
+      "threshold": 0.65,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_no_residue_convex",
+      "threshold": 0.7,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_no_residue_convex",
+      "threshold": 0.75,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_no_residue_convex",
+      "threshold": 0.8,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_no_residue_convex",
+      "threshold": 0.85,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_no_residue_convex",
+      "threshold": 0.9,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_no_residue_convex",
+      "threshold": 0.95,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "ecp_no_residue_convex",
+      "threshold": 1.0,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "pole_aware_posthoc",
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "pole_aware_posthoc",
+      "threshold": 0.05,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "pole_aware_posthoc",
+      "threshold": 0.1,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "pole_aware_posthoc",
+      "threshold": 0.15,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "pole_aware_posthoc",
+      "threshold": 0.2,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "pole_aware_posthoc",
+      "threshold": 0.25,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "pole_aware_posthoc",
+      "threshold": 0.3,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "pole_aware_posthoc",
+      "threshold": 0.35,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "pole_aware_posthoc",
+      "threshold": 0.4,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "pole_aware_posthoc",
+      "threshold": 0.45,
+      "coverage": 1.0,
+      "accepted_count": 12,
+      "selective_accuracy": 0.3333333333333333,
+      "selective_risk": 0.6666666666666667,
+      "unsupported_rejection_rate": 0.0
+    },
+    {
+      "score": "pole_aware_posthoc",
+      "threshold": 0.5,
+      "coverage": 0.5,
+      "accepted_count": 6,
+      "selective_accuracy": 0.6666666666666666,
+      "selective_risk": 0.33333333333333337,
+      "unsupported_rejection_rate": 0.75
+    },
+    {
+      "score": "pole_aware_posthoc",
+      "threshold": 0.55,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "pole_aware_posthoc",
+      "threshold": 0.6,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "pole_aware_posthoc",
+      "threshold": 0.65,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "pole_aware_posthoc",
+      "threshold": 0.7,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "pole_aware_posthoc",
+      "threshold": 0.75,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "pole_aware_posthoc",
+      "threshold": 0.8,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "pole_aware_posthoc",
+      "threshold": 0.85,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "pole_aware_posthoc",
+      "threshold": 0.9,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "pole_aware_posthoc",
+      "threshold": 0.95,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    },
+    {
+      "score": "pole_aware_posthoc",
+      "threshold": 1.0,
+      "coverage": 0.0,
+      "accepted_count": 0,
+      "selective_accuracy": null,
+      "selective_risk": null,
+      "unsupported_rejection_rate": 1.0
+    }
+  ],
+  "summary": {
+    "source": "exp6_adversarial_bridge",
+    "n_rows": 12,
+    "score_names": [
+      "mean_evidence",
+      "edge_product",
+      "depth_decay_090",
+      "final_self_confidence",
+      "ecp_calibrated_convex",
+      "ecp_no_residue_convex",
+      "pole_aware_posthoc"
+    ],
+    "best_thresholds": [
+      {
+        "score": "ecp_calibrated_convex",
+        "threshold": 0.45,
+        "coverage": 0.5,
+        "accepted_count": 6,
+        "selective_accuracy": 0.6666666666666666,
+        "selective_risk": 0.33333333333333337,
+        "unsupported_rejection_rate": 0.75
+      },
+      {
+        "score": "ecp_no_residue_convex",
+        "threshold": 0.45,
+        "coverage": 0.5,
+        "accepted_count": 6,
+        "selective_accuracy": 0.6666666666666666,
+        "selective_risk": 0.33333333333333337,
+        "unsupported_rejection_rate": 0.75
+      },
+      {
+        "score": "pole_aware_posthoc",
+        "threshold": 0.5,
+        "coverage": 0.5,
+        "accepted_count": 6,
+        "selective_accuracy": 0.6666666666666666,
+        "selective_risk": 0.33333333333333337,
+        "unsupported_rejection_rate": 0.75
+      },
+      {
+        "score": "depth_decay_090",
+        "threshold": 0.65,
+        "coverage": 0.3333333333333333,
+        "accepted_count": 4,
+        "selective_accuracy": 0.5,
+        "selective_risk": 0.5,
+        "unsupported_rejection_rate": 0.75
+      },
+      {
+        "score": "edge_product",
+        "threshold": 0.7,
+        "coverage": 0.5833333333333334,
+        "accepted_count": 7,
+        "selective_accuracy": 0.42857142857142855,
+        "selective_risk": 0.5714285714285714,
+        "unsupported_rejection_rate": 0.5
+      },
+      {
+        "score": "mean_evidence",
+        "threshold": 0.0,
+        "coverage": 1.0,
+        "accepted_count": 12,
+        "selective_accuracy": 0.3333333333333333,
+        "selective_risk": 0.6666666666666667,
+        "unsupported_rejection_rate": 0.0
+      },
+      {
+        "score": "final_self_confidence",
+        "threshold": 0.0,
+        "coverage": 1.0,
+        "accepted_count": 12,
+        "selective_accuracy": 0.3333333333333333,
+        "selective_risk": 0.6666666666666667,
+        "unsupported_rejection_rate": 0.0
+      }
+    ],
+    "main_question": "Does ECP produce better risk-coverage / unsupported-rejection behavior than simple baselines?"
+  }
+}

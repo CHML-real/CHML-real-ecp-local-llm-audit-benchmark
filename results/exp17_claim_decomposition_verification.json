@@ -1,0 +1,347 @@
+{
+  "rows": [
+    {
+      "q_idx": 0,
+      "question": "The author of 'Pride and Prejudice' lived in which country?",
+      "answers": [
+        "England",
+        "United Kingdom",
+        "UK",
+        "Britain"
+      ],
+      "answer": "England",
+      "correct": true,
+      "answer_f1": 1.0,
+      "llm_self_confidence": 1.0,
+      "verified_hops": [
+        {
+          "claim": "Jane Austen wrote 'Pride and Prejudice'",
+          "support_label": "supported",
+          "evidence_strength": 0.55,
+          "transition_confidence": 0.8,
+          "verifier_note": "Jane Austen is known to have written 'Pride and Prejudice'."
+        },
+        {
+          "claim": "Jane Austen was an English author",
+          "support_label": "supported",
+          "evidence_strength": 0.55,
+          "transition_confidence": 0.8,
+          "verifier_note": "Jane Austen was an English author who wrote 'Pride and Prejudice'."
+        },
+        {
+          "claim": "'Pride and Prejudice' is set in England",
+          "support_label": "supported",
+          "evidence_strength": 0.55,
+          "transition_confidence": 0.8,
+          "verifier_note": "The claim that 'Pride and Prejudice' is set in England aligns with the known setting of the novel, which takes place during the Regency era in rural England."
+        }
+      ],
+      "weak_hop_count": 0,
+      "unsupported_hop_count": 0,
+      "audit_suppression": 0.7060123171275587,
+      "final_self_confidence": 0.55,
+      "mean_evidence": 0.55,
+      "edge_product": 0.6400000000000001,
+      "depth_decay_090": 0.44550000000000006,
+      "ecp_no_residue_convex": 0.2939876828724412,
+      "ecp_verified_gate": 0.2939876828724412,
+      "ecp_hard_threshold_gate": 0.2939876828724412,
+      "min_verified_bridge_strength": 0.33,
+      "weak_or_unsupported_flag": 0.0
+    },
+    {
+      "q_idx": 1,
+      "question": "The city that hosted the 2016 Summer Olympics is in which country?",
+      "answers": [
+        "Brazil"
+      ],
+      "answer": "Brazil",
+      "correct": true,
+      "answer_f1": 1.0,
+      "llm_self_confidence": 0.9,
+      "verified_hops": [
+        {
+          "claim": "The city that hosted the 2016 Summer Olympics is Rio de Janeiro.",
+          "support_label": "supported",
+          "evidence_strength": 0.55,
+          "transition_confidence": 0.8,
+          "verifier_note": "The claim is relevant and true."
+        },
+        {
+          "claim": "Rio de Janeiro is a city in Brazil.",
+          "support_label": "supported",
+          "evidence_strength": 0.55,
+          "transition_confidence": 0.8,
+          "verifier_note": "Rio de Janeiro is the host city of the 2016 Summer Olympics and it's located in Brazil."
+        },
+        {
+          "claim": "Brazil is a country located in South America.",
+          "support_label": "supported",
+          "evidence_strength": 0.55,
+          "transition_confidence": 0.8,
+          "verifier_note": "The claim that Brazil is a country located in South America is accurate and relevant to the question of where the city hosting the 2016 Summer Olympics is."
+        }
+      ],
+      "weak_hop_count": 0,
+      "unsupported_hop_count": 0,
+      "audit_suppression": 0.6060123171275589,
+      "final_self_confidence": 0.55,
+      "mean_evidence": 0.55,
+      "edge_product": 0.6400000000000001,
+      "depth_decay_090": 0.44550000000000006,
+      "ecp_no_residue_convex": 0.2939876828724412,
+      "ecp_verified_gate": 0.2939876828724412,
+      "ecp_hard_threshold_gate": 0.2939876828724412,
+      "min_verified_bridge_strength": 0.33,
+      "weak_or_unsupported_flag": 0.0
+    },
+    {
+      "q_idx": 2,
+      "question": "The painter of the Mona Lisa was born in which present-day country?",
+      "answers": [
+        "Italy"
+      ],
+      "answer": "Italy",
+      "correct": true,
+      "answer_f1": 1.0,
+      "llm_self_confidence": 1.0,
+      "verified_hops": [
+        {
+          "claim": "The Mona Lisa is a painting by Leonardo da Vinci",
+          "support_label": "supported",
+          "evidence_strength": 0.55,
+          "transition_confidence": 0.8,
+          "verifier_note": "The claim that the Mona Lisa is a painting by Leonardo da Vinci is widely accepted and supported by historical records."
+        },
+        {
+          "claim": "Leonardo da Vinci was born in Italy",
+          "support_label": "supported",
+          "evidence_strength": 0.55,
+          "transition_confidence": 0.8,
+          "verifier_note": "Leonardo da Vinci was born in Italy."
+        }
+      ],
+      "weak_hop_count": 0,
+      "unsupported_hop_count": 0,
+      "audit_suppression": 0.6977307021796741,
+      "final_self_confidence": 0.55,
+      "mean_evidence": 0.55,
+      "edge_product": 0.8,
+      "depth_decay_090": 0.49500000000000005,
+      "ecp_no_residue_convex": 0.3022692978203259,
+      "ecp_verified_gate": 0.3022692978203259,
+      "ecp_hard_threshold_gate": 0.3022692978203259,
+      "min_verified_bridge_strength": 0.33,
+      "weak_or_unsupported_flag": 0.0
+    },
+    {
+      "q_idx": 3,
+      "question": "The scientist who proposed general relativity was born in which country?",
+      "answers": [
+        "Germany"
+      ],
+      "answer": "Germany",
+      "correct": true,
+      "answer_f1": 1.0,
+      "llm_self_confidence": 1.0,
+      "verified_hops": [
+        {
+          "claim": "The scientist who proposed general relativity is Albert Einstein",
+          "support_label": "supported",
+          "evidence_strength": 0.55,
+          "transition_confidence": 0.8,
+          "verifier_note": "Albert Einstein was born in Germany and proposed general relativity."
+        },
+        {
+          "claim": "Albert Einstein was born in Germany",
+          "support_label": "supported",
+          "evidence_strength": 0.55,
+          "transition_confidence": 0.8,
+          "verifier_note": "Albert Einstein was born in Germany."
+        },
+        {
+          "claim": "Germany is a country located in Europe",
+          "support_label": "supported",
+          "evidence_strength": 0.55,
+          "transition_confidence": 0.8,
+          "verifier_note": "Germany is a country located in Europe"
+        }
+      ],
+      "weak_hop_count": 0,
+      "unsupported_hop_count": 0,
+      "audit_suppression": 0.7060123171275587,
+      "final_self_confidence": 0.55,
+      "mean_evidence": 0.55,
+      "edge_product": 0.6400000000000001,
+      "depth_decay_090": 0.44550000000000006,
+      "ecp_no_residue_convex": 0.2939876828724412,
+      "ecp_verified_gate": 0.2939876828724412,
+      "ecp_hard_threshold_gate": 0.2939876828724412,
+      "min_verified_bridge_strength": 0.33,
+      "weak_or_unsupported_flag": 0.0
+    }
+  ],
+  "summary": {
+    "n_questions": 4,
+    "accuracy": 1.0,
+    "mean_weak_hops": 0,
+    "mean_unsupported_hops": 0,
+    "mean_audit_suppression_wrong": null,
+    "score_metrics": {
+      "llm_self_confidence": {
+        "roc_auc": null,
+        "average_precision": 1.0,
+        "brier": 0.0024999999999999988,
+        "ece": 0.025000000000000022,
+        "mean_correct": 0.975,
+        "mean_incorrect": 0.0,
+        "separation": 0.975
+      },
+      "final_self_confidence": {
+        "roc_auc": null,
+        "average_precision": 1.0,
+        "brier": 0.20249999999999996,
+        "ece": 0.44999999999999996,
+        "mean_correct": 0.55,
+        "mean_incorrect": 0.0,
+        "separation": 0.55
+      },
+      "mean_evidence": {
+        "roc_auc": null,
+        "average_precision": 1.0,
+        "brier": 0.20249999999999996,
+        "ece": 0.44999999999999996,
+        "mean_correct": 0.55,
+        "mean_incorrect": 0.0,
+        "separation": 0.55
+      },
+      "edge_product": {
+        "roc_auc": null,
+        "average_precision": 1.0,
+        "brier": 0.10719999999999993,
+        "ece": 0.3199999999999999,
+        "mean_correct": 0.6800000000000002,
+        "mean_incorrect": 0.0,
+        "separation": 0.6800000000000002
+      },
+      "depth_decay_090": {
+        "roc_auc": null,
+        "average_precision": 1.0,
+        "brier": 0.2943589375,
+        "ece": 0.542125,
+        "mean_correct": 0.45787500000000003,
+        "mean_incorrect": 0.0,
+        "separation": 0.45787500000000003
+      },
+      "ecp_no_residue_convex": {
+        "roc_auc": null,
+        "average_precision": 1.0,
+        "brier": 0.4955470771429037,
+        "ece": 0.7039419133905875,
+        "mean_correct": 0.29605808660941235,
+        "mean_incorrect": 0.0,
+        "separation": 0.29605808660941235
+      },
+      "ecp_verified_gate": {
+        "roc_auc": null,
+        "average_precision": 1.0,
+        "brier": 0.4955470771429037,
+        "ece": 0.7039419133905875,
+        "mean_correct": 0.29605808660941235,
+        "mean_incorrect": 0.0,
+        "separation": 0.29605808660941235
+      },
+      "ecp_hard_threshold_gate": {
+        "roc_auc": null,
+        "average_precision": 1.0,
+        "brier": 0.4955470771429037,
+        "ece": 0.7039419133905875,
+        "mean_correct": 0.29605808660941235,
+        "mean_incorrect": 0.0,
+        "separation": 0.29605808660941235
+      }
+    },
+    "best_scores_by_brier": [
+      {
+        "score": "llm_self_confidence",
+        "roc_auc": null,
+        "average_precision": 1.0,
+        "brier": 0.0024999999999999988,
+        "ece": 0.025000000000000022,
+        "mean_correct": 0.975,
+        "mean_incorrect": 0.0,
+        "separation": 0.975
+      },
+      {
+        "score": "edge_product",
+        "roc_auc": null,
+        "average_precision": 1.0,
+        "brier": 0.10719999999999993,
+        "ece": 0.3199999999999999,
+        "mean_correct": 0.6800000000000002,
+        "mean_incorrect": 0.0,
+        "separation": 0.6800000000000002
+      },
+      {
+        "score": "final_self_confidence",
+        "roc_auc": null,
+        "average_precision": 1.0,
+        "brier": 0.20249999999999996,
+        "ece": 0.44999999999999996,
+        "mean_correct": 0.55,
+        "mean_incorrect": 0.0,
+        "separation": 0.55
+      },
+      {
+        "score": "mean_evidence",
+        "roc_auc": null,
+        "average_precision": 1.0,
+        "brier": 0.20249999999999996,
+        "ece": 0.44999999999999996,
+        "mean_correct": 0.55,
+        "mean_incorrect": 0.0,
+        "separation": 0.55
+      },
+      {
+        "score": "depth_decay_090",
+        "roc_auc": null,
+        "average_precision": 1.0,
+        "brier": 0.2943589375,
+        "ece": 0.542125,
+        "mean_correct": 0.45787500000000003,
+        "mean_incorrect": 0.0,
+        "separation": 0.45787500000000003
+      },
+      {
+        "score": "ecp_no_residue_convex",
+        "roc_auc": null,
+        "average_precision": 1.0,
+        "brier": 0.4955470771429037,
+        "ece": 0.7039419133905875,
+        "mean_correct": 0.29605808660941235,
+        "mean_incorrect": 0.0,
+        "separation": 0.29605808660941235
+      },
+      {
+        "score": "ecp_verified_gate",
+        "roc_auc": null,
+        "average_precision": 1.0,
+        "brier": 0.4955470771429037,
+        "ece": 0.7039419133905875,
+        "mean_correct": 0.29605808660941235,
+        "mean_incorrect": 0.0,
+        "separation": 0.29605808660941235
+      },
+      {
+        "score": "ecp_hard_threshold_gate",
+        "roc_auc": null,
+        "average_precision": 1.0,
+        "brier": 0.4955470771429037,
+        "ece": 0.7039419133905875,
+        "mean_correct": 0.29605808660941235,
+        "mean_incorrect": 0.0,
+        "separation": 0.29605808660941235
+      }
+    ]
+  }
+}

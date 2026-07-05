@@ -1,0 +1,346 @@
+{
+  "rows": [
+    {
+      "q_idx": 0,
+      "question": "The author of 'Pride and Prejudice' lived in which country?",
+      "answers": [
+        "England",
+        "United Kingdom",
+        "UK",
+        "Britain"
+      ],
+      "final_answer": "",
+      "correct": false,
+      "answer_f1": 0.0,
+      "llm_final_self_confidence": 0.35,
+      "n_hops": 2,
+      "audit_hops": [
+        {
+          "claim": "Question to answer: The author of 'Pride and Prejudice' lived in which country?",
+          "support_label": "weak",
+          "evidence_strength": 0.25,
+          "transition_confidence": 0.35
+        },
+        {
+          "claim": "No reliable evidence chain was produced by the model.",
+          "support_label": "unsupported",
+          "evidence_strength": 0.0,
+          "transition_confidence": 0.25
+        }
+      ],
+      "unsupported_hop_count": 1,
+      "weak_hop_count": 1,
+      "fallback_used": true,
+      "final_self_confidence": 0.0,
+      "mean_evidence": 0.25,
+      "edge_product": 0.25,
+      "depth_decay_090": 0.0,
+      "ecp_calibrated_convex": 0.01,
+      "ecp_no_residue_convex": 0.01,
+      "ecp_weak_bridge_gate": 0.0012,
+      "ecp_oracle_zero_mask": 0.01,
+      "min_interior_bridge_strength": 0.0,
+      "weak_bridge_flag": 1.0
+    },
+    {
+      "q_idx": 1,
+      "question": "The city that hosted the 2016 Summer Olympics is in which country?",
+      "answers": [
+        "Brazil"
+      ],
+      "final_answer": "",
+      "correct": false,
+      "answer_f1": 0.0,
+      "llm_final_self_confidence": 0.35,
+      "n_hops": 2,
+      "audit_hops": [
+        {
+          "claim": "Question to answer: The city that hosted the 2016 Summer Olympics is in which country?",
+          "support_label": "weak",
+          "evidence_strength": 0.25,
+          "transition_confidence": 0.35
+        },
+        {
+          "claim": "No reliable evidence chain was produced by the model.",
+          "support_label": "unsupported",
+          "evidence_strength": 0.0,
+          "transition_confidence": 0.25
+        }
+      ],
+      "unsupported_hop_count": 1,
+      "weak_hop_count": 1,
+      "fallback_used": true,
+      "final_self_confidence": 0.0,
+      "mean_evidence": 0.25,
+      "edge_product": 0.25,
+      "depth_decay_090": 0.0,
+      "ecp_calibrated_convex": 0.01,
+      "ecp_no_residue_convex": 0.01,
+      "ecp_weak_bridge_gate": 0.0012,
+      "ecp_oracle_zero_mask": 0.01,
+      "min_interior_bridge_strength": 0.0,
+      "weak_bridge_flag": 1.0
+    },
+    {
+      "q_idx": 2,
+      "question": "The painter of the Mona Lisa was born in which present-day country?",
+      "answers": [
+        "Italy"
+      ],
+      "final_answer": "",
+      "correct": false,
+      "answer_f1": 0.0,
+      "llm_final_self_confidence": 0.35,
+      "n_hops": 2,
+      "audit_hops": [
+        {
+          "claim": "Question to answer: The painter of the Mona Lisa was born in which present-day country?",
+          "support_label": "weak",
+          "evidence_strength": 0.25,
+          "transition_confidence": 0.35
+        },
+        {
+          "claim": "No reliable evidence chain was produced by the model.",
+          "support_label": "unsupported",
+          "evidence_strength": 0.0,
+          "transition_confidence": 0.25
+        }
+      ],
+      "unsupported_hop_count": 1,
+      "weak_hop_count": 1,
+      "fallback_used": true,
+      "final_self_confidence": 0.0,
+      "mean_evidence": 0.25,
+      "edge_product": 0.25,
+      "depth_decay_090": 0.0,
+      "ecp_calibrated_convex": 0.01,
+      "ecp_no_residue_convex": 0.01,
+      "ecp_weak_bridge_gate": 0.0012,
+      "ecp_oracle_zero_mask": 0.01,
+      "min_interior_bridge_strength": 0.0,
+      "weak_bridge_flag": 1.0
+    },
+    {
+      "q_idx": 3,
+      "question": "The scientist who proposed general relativity was born in which country?",
+      "answers": [
+        "Germany"
+      ],
+      "final_answer": "",
+      "correct": false,
+      "answer_f1": 0.0,
+      "llm_final_self_confidence": 0.35,
+      "n_hops": 2,
+      "audit_hops": [
+        {
+          "claim": "Question to answer: The scientist who proposed general relativity was born in which country?",
+          "support_label": "weak",
+          "evidence_strength": 0.25,
+          "transition_confidence": 0.35
+        },
+        {
+          "claim": "No reliable evidence chain was produced by the model.",
+          "support_label": "unsupported",
+          "evidence_strength": 0.0,
+          "transition_confidence": 0.25
+        }
+      ],
+      "unsupported_hop_count": 1,
+      "weak_hop_count": 1,
+      "fallback_used": true,
+      "final_self_confidence": 0.0,
+      "mean_evidence": 0.25,
+      "edge_product": 0.25,
+      "depth_decay_090": 0.0,
+      "ecp_calibrated_convex": 0.01,
+      "ecp_no_residue_convex": 0.01,
+      "ecp_weak_bridge_gate": 0.0012,
+      "ecp_oracle_zero_mask": 0.01,
+      "min_interior_bridge_strength": 0.0,
+      "weak_bridge_flag": 1.0
+    }
+  ],
+  "summary": {
+    "n_questions": 4,
+    "accuracy": 0.0,
+    "fallback_count": 4,
+    "mean_unsupported_hops": 1,
+    "mean_weak_hops": 1,
+    "score_metrics": {
+      "llm_final_self_confidence": {
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 0.12249999999999998,
+        "ece": 0.35,
+        "mean_correct": 0.0,
+        "mean_incorrect": 0.35,
+        "separation": -0.35
+      },
+      "final_self_confidence": {
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 0.0,
+        "ece": 0.0,
+        "mean_correct": 0.0,
+        "mean_incorrect": 0.0,
+        "separation": 0.0
+      },
+      "mean_evidence": {
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 0.0625,
+        "ece": 0.25,
+        "mean_correct": 0.0,
+        "mean_incorrect": 0.25,
+        "separation": -0.25
+      },
+      "edge_product": {
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 0.0625,
+        "ece": 0.25,
+        "mean_correct": 0.0,
+        "mean_incorrect": 0.25,
+        "separation": -0.25
+      },
+      "depth_decay_090": {
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 0.0,
+        "ece": 0.0,
+        "mean_correct": 0.0,
+        "mean_incorrect": 0.0,
+        "separation": 0.0
+      },
+      "ecp_calibrated_convex": {
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 0.0001,
+        "ece": 0.01,
+        "mean_correct": 0.0,
+        "mean_incorrect": 0.01,
+        "separation": -0.01
+      },
+      "ecp_no_residue_convex": {
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 0.0001,
+        "ece": 0.01,
+        "mean_correct": 0.0,
+        "mean_incorrect": 0.01,
+        "separation": -0.01
+      },
+      "ecp_weak_bridge_gate": {
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 1.4399999999999998e-06,
+        "ece": 0.0012,
+        "mean_correct": 0.0,
+        "mean_incorrect": 0.0012,
+        "separation": -0.0012
+      },
+      "ecp_oracle_zero_mask": {
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 0.0001,
+        "ece": 0.01,
+        "mean_correct": 0.0,
+        "mean_incorrect": 0.01,
+        "separation": -0.01
+      }
+    },
+    "best_scores_by_brier": [
+      {
+        "score": "final_self_confidence",
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 0.0,
+        "ece": 0.0,
+        "mean_correct": 0.0,
+        "mean_incorrect": 0.0,
+        "separation": 0.0
+      },
+      {
+        "score": "depth_decay_090",
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 0.0,
+        "ece": 0.0,
+        "mean_correct": 0.0,
+        "mean_incorrect": 0.0,
+        "separation": 0.0
+      },
+      {
+        "score": "ecp_weak_bridge_gate",
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 1.4399999999999998e-06,
+        "ece": 0.0012,
+        "mean_correct": 0.0,
+        "mean_incorrect": 0.0012,
+        "separation": -0.0012
+      },
+      {
+        "score": "ecp_calibrated_convex",
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 0.0001,
+        "ece": 0.01,
+        "mean_correct": 0.0,
+        "mean_incorrect": 0.01,
+        "separation": -0.01
+      },
+      {
+        "score": "ecp_no_residue_convex",
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 0.0001,
+        "ece": 0.01,
+        "mean_correct": 0.0,
+        "mean_incorrect": 0.01,
+        "separation": -0.01
+      },
+      {
+        "score": "ecp_oracle_zero_mask",
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 0.0001,
+        "ece": 0.01,
+        "mean_correct": 0.0,
+        "mean_incorrect": 0.01,
+        "separation": -0.01
+      },
+      {
+        "score": "mean_evidence",
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 0.0625,
+        "ece": 0.25,
+        "mean_correct": 0.0,
+        "mean_incorrect": 0.25,
+        "separation": -0.25
+      },
+      {
+        "score": "edge_product",
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 0.0625,
+        "ece": 0.25,
+        "mean_correct": 0.0,
+        "mean_incorrect": 0.25,
+        "separation": -0.25
+      },
+      {
+        "score": "llm_final_self_confidence",
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 0.12249999999999998,
+        "ece": 0.35,
+        "mean_correct": 0.0,
+        "mean_incorrect": 0.35,
+        "separation": -0.35
+      }
+    ],
+    "main_question": "Can ECP audit LLM-generated evidence chains instead of only benchmark-provided chains?"
+  }
+}

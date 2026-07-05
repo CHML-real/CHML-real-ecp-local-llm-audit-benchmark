@@ -1,0 +1,2816 @@
+{
+  "results": [
+    {
+      "chain_idx": 0,
+      "topic": "confidence propagation across a citation chain",
+      "n_hops": 3,
+      "dropped_evidence_positions": [
+        2
+      ],
+      "edges": [
+        {
+          "source_id": "exp1_c0_h0",
+          "target_id": "exp1_c0_h1",
+          "weight": 0.72
+        },
+        {
+          "source_id": "exp1_c0_h1",
+          "target_id": "exp1_c0_h2",
+          "weight": 0.605
+        }
+      ],
+      "hop_records": [
+        {
+          "hop": 0,
+          "node_id": "exp1_c0_h0",
+          "statement": "A multi-hop answer begins with a retrieved public evidence item about confidence propagation across a citation chain.",
+          "evidence_count": 1,
+          "base_score": 0.33,
+          "confidence": 0.43918796992481207,
+          "original_confidence": 0.08187969924812033,
+          "recommended_confidence": 0.43918796992481207,
+          "pole_aware_posthoc_confidence": 0.43400000000000005,
+          "pole_order": 1,
+          "pole_sources": [
+            "position_boundary"
+          ],
+          "breakdown": {
+            "base_score": 0.33,
+            "ladder_propagation": 1.0,
+            "residue_penalty": 0.24812030075187969,
+            "laurent_correction": 0.0,
+            "raw_confidence": 0.08187969924812033,
+            "confidence": 0.08187969924812033,
+            "pole_order": 1,
+            "path_count": 0
+          }
+        },
+        {
+          "hop": 1,
+          "node_id": "exp1_c0_h1",
+          "statement": "The next hop depends on whether the previous evidence item directly supports the intermediate claim.",
+          "evidence_count": 1,
+          "base_score": 0.33,
+          "confidence": 0.29357585573597156,
+          "original_confidence": 0.01123212809713133,
+          "recommended_confidence": 0.29357585573597156,
+          "pole_aware_posthoc_confidence": 0.295246750824801,
+          "pole_order": 0,
+          "pole_sources": [],
+          "breakdown": {
+            "base_score": 0.33,
+            "ladder_propagation": 0.034036751809488876,
+            "residue_penalty": 0.0,
+            "laurent_correction": 0.0,
+            "raw_confidence": 0.01123212809713133,
+            "confidence": 0.01123212809713133,
+            "pole_order": 0,
+            "path_count": 1
+          }
+        },
+        {
+          "hop": 2,
+          "node_id": "exp1_c0_h2",
+          "statement": "A missing or weak citation lowers the reliability of downstream reasoning steps.",
+          "evidence_count": 0,
+          "base_score": 0.0,
+          "confidence": 0.0219212252222374,
+          "original_confidence": 0.01,
+          "recommended_confidence": 0.0219212252222374,
+          "pole_aware_posthoc_confidence": 0.01,
+          "pole_order": 1,
+          "pole_sources": [
+            "zero_evidence"
+          ],
+          "breakdown": {
+            "base_score": 0.0,
+            "ladder_propagation": 0.01,
+            "residue_penalty": 0.003665310487974066,
+            "laurent_correction": 0.0,
+            "raw_confidence": -0.003665310487974066,
+            "confidence": 0.01,
+            "pole_order": 1,
+            "path_count": 1
+          }
+        }
+      ],
+      "hop_confidences": [
+        0.43918796992481207,
+        0.29357585573597156,
+        0.0219212252222374
+      ],
+      "baselines": {
+        "self_confidence_final": 0.0,
+        "mean_evidence": 0.55,
+        "edge_product": 0.4356,
+        "depth_decay_090": 0.0
+      },
+      "ecp_variants": {
+        "ecp_original_multiplicative": {
+          "summary": {
+            "exp1_c0_h0": 0.08187969924812033,
+            "exp1_c0_h1": 0.01123212809713133,
+            "exp1_c0_h2": 0.01
+          },
+          "singular_nodes": [
+            "exp1_c0_h0",
+            "exp1_c0_h2"
+          ],
+          "double_pole_nodes": [],
+          "breakdowns": {
+            "exp1_c0_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "residue_penalty": 0.24812030075187969,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.08187969924812033,
+              "confidence": 0.08187969924812033,
+              "pole_order": 1,
+              "path_count": 0
+            },
+            "exp1_c0_h1": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.034036751809488876,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.01123212809713133,
+              "confidence": 0.01123212809713133,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c0_h2": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.003665310487974066,
+              "laurent_correction": 0.0,
+              "raw_confidence": -0.003665310487974066,
+              "confidence": 0.01,
+              "pole_order": 1,
+              "path_count": 1
+            }
+          },
+          "pole_sources": {
+            "exp1_c0_h0": [
+              "position_boundary"
+            ],
+            "exp1_c0_h1": [],
+            "exp1_c0_h2": [
+              "zero_evidence"
+            ]
+          },
+          "final_confidence": 0.01,
+          "floor_fraction": 0.3333333333333333
+        },
+        "ecp_original_convex": {
+          "summary": {
+            "exp1_c0_h0": 0.3163796992481203,
+            "exp1_c0_h1": 0.26053079994081285,
+            "exp1_c0_h2": 0.04137868044932571
+          },
+          "singular_nodes": [
+            "exp1_c0_h0",
+            "exp1_c0_h2"
+          ],
+          "double_pole_nodes": [],
+          "breakdowns": {
+            "exp1_c0_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "residue_penalty": 0.24812030075187969,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.3163796992481203,
+              "confidence": 0.3163796992481203,
+              "pole_order": 1,
+              "path_count": 0
+            },
+            "exp1_c0_h1": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.13151657125946528,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.26053079994081285,
+              "confidence": 0.26053079994081285,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c0_h2": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.12869711696371366,
+              "residue_penalty": 0.003665310487974066,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.04137868044932571,
+              "confidence": 0.04137868044932571,
+              "pole_order": 1,
+              "path_count": 1
+            }
+          },
+          "pole_sources": {
+            "exp1_c0_h0": [
+              "position_boundary"
+            ],
+            "exp1_c0_h1": [],
+            "exp1_c0_h2": [
+              "zero_evidence"
+            ]
+          },
+          "final_confidence": 0.04137868044932571,
+          "floor_fraction": 0.0
+        },
+        "ecp_calibrated_convex": {
+          "summary": {
+            "exp1_c0_h0": 0.43918796992481207,
+            "exp1_c0_h1": 0.29357585573597156,
+            "exp1_c0_h2": 0.0219212252222374
+          },
+          "singular_nodes": [
+            "exp1_c0_h0",
+            "exp1_c0_h2"
+          ],
+          "double_pole_nodes": [],
+          "breakdowns": {
+            "exp1_c0_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "residue_penalty": 0.02481203007518797,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.43918796992481207,
+              "confidence": 0.43918796992481207,
+              "pole_order": 1,
+              "path_count": 0
+            },
+            "exp1_c0_h1": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.1478792786798576,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.29357585573597156,
+              "confidence": 0.29357585573597156,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c0_h2": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.11143878135517403,
+              "residue_penalty": 0.0003665310487974066,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.0219212252222374,
+              "confidence": 0.0219212252222374,
+              "pole_order": 1,
+              "path_count": 1
+            }
+          },
+          "pole_sources": {
+            "exp1_c0_h0": [
+              "position_boundary"
+            ],
+            "exp1_c0_h1": [],
+            "exp1_c0_h2": [
+              "zero_evidence"
+            ]
+          },
+          "final_confidence": 0.0219212252222374,
+          "floor_fraction": 0.0
+        },
+        "ecp_soft_residue_convex": {
+          "summary": {
+            "exp1_c0_h0": 0.43546992481203006,
+            "exp1_c0_h1": 0.28415684329821206,
+            "exp1_c0_h2": 0.026049524399029723
+          },
+          "singular_nodes": [
+            "exp1_c0_h0",
+            "exp1_c0_h2"
+          ],
+          "double_pole_nodes": [],
+          "breakdowns": {
+            "exp1_c0_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "residue_penalty": 0.06203007518796992,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.43546992481203006,
+              "confidence": 0.43546992481203006,
+              "pole_order": 1,
+              "path_count": 0
+            },
+            "exp1_c0_h1": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.14662737319284824,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.28415684329821206,
+              "confidence": 0.28415684329821206,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c0_h2": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.10786340808409296,
+              "residue_penalty": 0.0009163276219935165,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.026049524399029723,
+              "confidence": 0.026049524399029723,
+              "pole_order": 1,
+              "path_count": 1
+            }
+          },
+          "pole_sources": {
+            "exp1_c0_h0": [
+              "position_boundary"
+            ],
+            "exp1_c0_h1": [],
+            "exp1_c0_h2": [
+              "zero_evidence"
+            ]
+          },
+          "final_confidence": 0.026049524399029723,
+          "floor_fraction": 0.0
+        },
+        "ecp_no_residue_convex": {
+          "summary": {
+            "exp1_c0_h0": 0.464,
+            "exp1_c0_h1": 0.295246750824801,
+            "exp1_c0_h2": 0.02241460765123752
+          },
+          "singular_nodes": [
+            "exp1_c0_h0",
+            "exp1_c0_h2"
+          ],
+          "double_pole_nodes": [],
+          "breakdowns": {
+            "exp1_c0_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.464,
+              "confidence": 0.464,
+              "pole_order": 1,
+              "path_count": 0
+            },
+            "exp1_c0_h1": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.15623375412400484,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.295246750824801,
+              "confidence": 0.295246750824801,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c0_h2": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.11207303825618758,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.02241460765123752,
+              "confidence": 0.02241460765123752,
+              "pole_order": 1,
+              "path_count": 1
+            }
+          },
+          "pole_sources": {
+            "exp1_c0_h0": [
+              "position_boundary"
+            ],
+            "exp1_c0_h1": [],
+            "exp1_c0_h2": [
+              "zero_evidence"
+            ]
+          },
+          "final_confidence": 0.02241460765123752,
+          "floor_fraction": 0.0
+        },
+        "pole_aware_posthoc": {
+          "summary": {
+            "exp1_c0_h0": 0.43400000000000005,
+            "exp1_c0_h1": 0.295246750824801,
+            "exp1_c0_h2": 0.01
+          },
+          "breakdowns": {
+            "exp1_c0_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "structural": 0.464,
+              "position_penalty_applied": 0.03,
+              "zero_evidence_penalty_applied": 0.0,
+              "confidence": 0.43400000000000005,
+              "pole_sources": [
+                "position_boundary"
+              ],
+              "evidence_count": 1
+            },
+            "exp1_c0_h1": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.15623375412400484,
+              "structural": 0.295246750824801,
+              "position_penalty_applied": 0.0,
+              "zero_evidence_penalty_applied": 0.0,
+              "confidence": 0.295246750824801,
+              "pole_sources": [],
+              "evidence_count": 1
+            },
+            "exp1_c0_h2": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.11207303825618758,
+              "structural": 0.02241460765123752,
+              "position_penalty_applied": 0.0,
+              "zero_evidence_penalty_applied": 0.35,
+              "confidence": 0.01,
+              "pole_sources": [
+                "zero_evidence"
+              ],
+              "evidence_count": 0
+            }
+          },
+          "final_confidence": 0.01,
+          "floor_fraction": 0.3333333333333333,
+          "note": "Posthoc experiment-level pole-aware score; not part of upstream ecp 0.1.0 API."
+        }
+      }
+    },
+    {
+      "chain_idx": 1,
+      "topic": "unsupported intermediate claims in stepwise reasoning",
+      "n_hops": 8,
+      "dropped_evidence_positions": [
+        1,
+        5,
+        6,
+        7
+      ],
+      "edges": [
+        {
+          "source_id": "exp1_c1_h0",
+          "target_id": "exp1_c1_h1",
+          "weight": 0.64
+        },
+        {
+          "source_id": "exp1_c1_h1",
+          "target_id": "exp1_c1_h2",
+          "weight": 0.605
+        },
+        {
+          "source_id": "exp1_c1_h2",
+          "target_id": "exp1_c1_h3",
+          "weight": 0.57
+        },
+        {
+          "source_id": "exp1_c1_h3",
+          "target_id": "exp1_c1_h4",
+          "weight": 0.535
+        },
+        {
+          "source_id": "exp1_c1_h4",
+          "target_id": "exp1_c1_h5",
+          "weight": 0.49999999999999994
+        },
+        {
+          "source_id": "exp1_c1_h5",
+          "target_id": "exp1_c1_h6",
+          "weight": 0.4649999999999999
+        },
+        {
+          "source_id": "exp1_c1_h6",
+          "target_id": "exp1_c1_h7",
+          "weight": 0.43
+        }
+      ],
+      "hop_records": [
+        {
+          "hop": 0,
+          "node_id": "exp1_c1_h0",
+          "statement": "A multi-hop answer begins with a retrieved public evidence item about unsupported intermediate claims in stepwise reasoning.",
+          "evidence_count": 1,
+          "base_score": 0.33,
+          "confidence": 0.43918796992481207,
+          "original_confidence": 0.08187969924812033,
+          "recommended_confidence": 0.43918796992481207,
+          "pole_aware_posthoc_confidence": 0.43400000000000005,
+          "pole_order": 1,
+          "pole_sources": [
+            "position_boundary"
+          ],
+          "breakdown": {
+            "base_score": 0.33,
+            "ladder_propagation": 1.0,
+            "residue_penalty": 0.24812030075187969,
+            "laurent_correction": 0.0,
+            "raw_confidence": 0.08187969924812033,
+            "confidence": 0.08187969924812033,
+            "pole_order": 1,
+            "path_count": 0
+          }
+        },
+        {
+          "hop": 1,
+          "node_id": "exp1_c1_h1",
+          "statement": "The next hop depends on whether the previous evidence item directly supports the intermediate claim.",
+          "evidence_count": 0,
+          "base_score": 0.0,
+          "confidence": 0.016497959522330737,
+          "original_confidence": 0.01,
+          "recommended_confidence": 0.016497959522330737,
+          "pole_aware_posthoc_confidence": 0.01,
+          "pole_order": 1,
+          "pole_sources": [
+            "zero_evidence"
+          ],
+          "breakdown": {
+            "base_score": 0.0,
+            "ladder_propagation": 0.018527260985555502,
+            "residue_penalty": 0.00859427710860404,
+            "laurent_correction": 0.0,
+            "raw_confidence": -0.00859427710860404,
+            "confidence": 0.01,
+            "pole_order": 1,
+            "path_count": 1
+          }
+        },
+        {
+          "hop": 2,
+          "node_id": "exp1_c1_h2",
+          "statement": "A missing or weak citation lowers the reliability of downstream reasoning steps.",
+          "evidence_count": 1,
+          "base_score": 0.33,
+          "confidence": 0.266,
+          "original_confidence": 0.01,
+          "recommended_confidence": 0.266,
+          "pole_aware_posthoc_confidence": 0.266,
+          "pole_order": 0,
+          "pole_sources": [],
+          "breakdown": {
+            "base_score": 0.33,
+            "ladder_propagation": 0.01,
+            "residue_penalty": 0.0,
+            "laurent_correction": 0.0,
+            "raw_confidence": 0.0033000000000000004,
+            "confidence": 0.01,
+            "pole_order": 0,
+            "path_count": 1
+          }
+        },
+        {
+          "hop": 3,
+          "node_id": "exp1_c1_h3",
+          "statement": "Confidence should decay when the chain grows longer or when an unsupported hop appears.",
+          "evidence_count": 1,
+          "base_score": 0.33,
+          "confidence": 0.2797361140234106,
+          "original_confidence": 0.01,
+          "recommended_confidence": 0.2797361140234106,
+          "pole_aware_posthoc_confidence": 0.2797361140234106,
+          "pole_order": 0,
+          "pole_sources": [],
+          "breakdown": {
+            "base_score": 0.33,
+            "ladder_propagation": 0.01,
+            "residue_penalty": 0.0,
+            "laurent_correction": 0.0,
+            "raw_confidence": 0.0033000000000000004,
+            "confidence": 0.01,
+            "pole_order": 0,
+            "path_count": 1
+          }
+        },
+        {
+          "hop": 4,
+          "node_id": "exp1_c1_h4",
+          "statement": "A calibrated system should assign lower confidence to answers that depend on fragile intermediate evidence.",
+          "evidence_count": 1,
+          "base_score": 0.33,
+          "confidence": 0.28166753274926176,
+          "original_confidence": 0.01,
+          "recommended_confidence": 0.28166753274926176,
+          "pole_aware_posthoc_confidence": 0.28166753274926176,
+          "pole_order": 0,
+          "pole_sources": [],
+          "breakdown": {
+            "base_score": 0.33,
+            "ladder_propagation": 0.01,
+            "residue_penalty": 0.0,
+            "laurent_correction": 0.0,
+            "raw_confidence": 0.0033000000000000004,
+            "confidence": 0.01,
+            "pole_order": 0,
+            "path_count": 1
+          }
+        },
+        {
+          "hop": 5,
+          "node_id": "exp1_c1_h5",
+          "statement": "The final confidence should reflect both direct evidence quality and upstream propagation reliability.",
+          "evidence_count": 0,
+          "base_score": 0.0,
+          "confidence": 0.017823275629506953,
+          "original_confidence": 0.01,
+          "recommended_confidence": 0.017823275629506953,
+          "pole_aware_posthoc_confidence": 0.01,
+          "pole_order": 1,
+          "pole_sources": [
+            "zero_evidence"
+          ],
+          "breakdown": {
+            "base_score": 0.0,
+            "ladder_propagation": 0.01,
+            "residue_penalty": 0.004871568239563124,
+            "laurent_correction": 0.0,
+            "raw_confidence": -0.004871568239563124,
+            "confidence": 0.01,
+            "pole_order": 1,
+            "path_count": 1
+          }
+        },
+        {
+          "hop": 6,
+          "node_id": "exp1_c1_h6",
+          "statement": "A multi-hop answer begins with a retrieved public evidence item about unsupported intermediate claims in stepwise reasoning.",
+          "evidence_count": 0,
+          "base_score": 0.0,
+          "confidence": 0.01,
+          "original_confidence": 0.01,
+          "recommended_confidence": 0.01,
+          "pole_aware_posthoc_confidence": 0.01,
+          "pole_order": 1,
+          "pole_sources": [
+            "zero_evidence"
+          ],
+          "breakdown": {
+            "base_score": 0.0,
+            "ladder_propagation": 0.01,
+            "residue_penalty": 0.004225795328879849,
+            "laurent_correction": 0.0,
+            "raw_confidence": -0.004225795328879849,
+            "confidence": 0.01,
+            "pole_order": 1,
+            "path_count": 1
+          }
+        },
+        {
+          "hop": 7,
+          "node_id": "exp1_c1_h7",
+          "statement": "The next hop depends on whether the previous evidence item directly supports the intermediate claim.",
+          "evidence_count": 0,
+          "base_score": 0.0,
+          "confidence": 0.01,
+          "original_confidence": 0.01,
+          "recommended_confidence": 0.01,
+          "pole_aware_posthoc_confidence": 0.01,
+          "pole_order": 1,
+          "pole_sources": [
+            "zero_evidence"
+          ],
+          "breakdown": {
+            "base_score": 0.0,
+            "ladder_propagation": 0.01,
+            "residue_penalty": 0.003665310487974066,
+            "laurent_correction": 0.0,
+            "raw_confidence": -0.003665310487974066,
+            "confidence": 0.01,
+            "pole_order": 1,
+            "path_count": 1
+          }
+        }
+      ],
+      "hop_confidences": [
+        0.43918796992481207,
+        0.016497959522330737,
+        0.266,
+        0.2797361140234106,
+        0.28166753274926176,
+        0.017823275629506953,
+        0.01,
+        0.01
+      ],
+      "baselines": {
+        "self_confidence_final": 0.0,
+        "mean_evidence": 0.55,
+        "edge_product": 0.011804712083999996,
+        "depth_decay_090": 0.0
+      },
+      "ecp_variants": {
+        "ecp_original_multiplicative": {
+          "summary": {
+            "exp1_c1_h0": 0.08187969924812033,
+            "exp1_c1_h1": 0.01,
+            "exp1_c1_h2": 0.01,
+            "exp1_c1_h3": 0.01,
+            "exp1_c1_h4": 0.01,
+            "exp1_c1_h5": 0.01,
+            "exp1_c1_h6": 0.01,
+            "exp1_c1_h7": 0.01
+          },
+          "singular_nodes": [
+            "exp1_c1_h0",
+            "exp1_c1_h1",
+            "exp1_c1_h5",
+            "exp1_c1_h6",
+            "exp1_c1_h7"
+          ],
+          "double_pole_nodes": [],
+          "breakdowns": {
+            "exp1_c1_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "residue_penalty": 0.24812030075187969,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.08187969924812033,
+              "confidence": 0.08187969924812033,
+              "pole_order": 1,
+              "path_count": 0
+            },
+            "exp1_c1_h1": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.018527260985555502,
+              "residue_penalty": 0.00859427710860404,
+              "laurent_correction": 0.0,
+              "raw_confidence": -0.00859427710860404,
+              "confidence": 0.01,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c1_h2": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.0033000000000000004,
+              "confidence": 0.01,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c1_h3": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.0033000000000000004,
+              "confidence": 0.01,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c1_h4": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.0033000000000000004,
+              "confidence": 0.01,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c1_h5": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.004871568239563124,
+              "laurent_correction": 0.0,
+              "raw_confidence": -0.004871568239563124,
+              "confidence": 0.01,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c1_h6": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.004225795328879849,
+              "laurent_correction": 0.0,
+              "raw_confidence": -0.004225795328879849,
+              "confidence": 0.01,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c1_h7": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.003665310487974066,
+              "laurent_correction": 0.0,
+              "raw_confidence": -0.003665310487974066,
+              "confidence": 0.01,
+              "pole_order": 1,
+              "path_count": 1
+            }
+          },
+          "pole_sources": {
+            "exp1_c1_h0": [
+              "position_boundary"
+            ],
+            "exp1_c1_h1": [
+              "zero_evidence"
+            ],
+            "exp1_c1_h2": [],
+            "exp1_c1_h3": [],
+            "exp1_c1_h4": [],
+            "exp1_c1_h5": [
+              "zero_evidence"
+            ],
+            "exp1_c1_h6": [
+              "zero_evidence"
+            ],
+            "exp1_c1_h7": [
+              "zero_evidence"
+            ]
+          },
+          "final_confidence": 0.01,
+          "floor_fraction": 0.875
+        },
+        "ecp_original_convex": {
+          "summary": {
+            "exp1_c1_h0": 0.3163796992481203,
+            "exp1_c1_h1": 0.016461716737423866,
+            "exp1_c1_h2": 0.21800000000000003,
+            "exp1_c1_h3": 0.24113268960084583,
+            "exp1_c1_h4": 0.24642735335672483,
+            "exp1_c1_h5": 0.029221569264316433,
+            "exp1_c1_h6": 0.01,
+            "exp1_c1_h7": 0.01
+          },
+          "singular_nodes": [
+            "exp1_c1_h0",
+            "exp1_c1_h1",
+            "exp1_c1_h5",
+            "exp1_c1_h6",
+            "exp1_c1_h7"
+          ],
+          "double_pole_nodes": [],
+          "breakdowns": {
+            "exp1_c1_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "residue_penalty": 0.24812030075187969,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.3163796992481203,
+              "confidence": 0.3163796992481203,
+              "pole_order": 1,
+              "path_count": 0
+            },
+            "exp1_c1_h1": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.07158855384579402,
+              "residue_penalty": 0.00859427710860404,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.016461716737423866,
+              "confidence": 0.016461716737423866,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c1_h2": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.21800000000000003,
+              "confidence": 0.21800000000000003,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c1_h3": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.07609339885955943,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.24113268960084583,
+              "confidence": 0.24113268960084583,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c1_h4": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.0912210095906423,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.24642735335672483,
+              "confidence": 0.24642735335672483,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c1_h5": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.09740896429679875,
+              "residue_penalty": 0.004871568239563124,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.029221569264316433,
+              "confidence": 0.029221569264316433,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c1_h6": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.011767578914425226,
+              "residue_penalty": 0.004225795328879849,
+              "laurent_correction": 0.0,
+              "raw_confidence": -0.0001071427088310201,
+              "confidence": 0.01,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c1_h7": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.003665310487974066,
+              "laurent_correction": 0.0,
+              "raw_confidence": -0.0001653104879740662,
+              "confidence": 0.01,
+              "pole_order": 1,
+              "path_count": 1
+            }
+          },
+          "pole_sources": {
+            "exp1_c1_h0": [
+              "position_boundary"
+            ],
+            "exp1_c1_h1": [
+              "zero_evidence"
+            ],
+            "exp1_c1_h2": [],
+            "exp1_c1_h3": [],
+            "exp1_c1_h4": [],
+            "exp1_c1_h5": [
+              "zero_evidence"
+            ],
+            "exp1_c1_h6": [
+              "zero_evidence"
+            ],
+            "exp1_c1_h7": [
+              "zero_evidence"
+            ]
+          },
+          "final_confidence": 0.01,
+          "floor_fraction": 0.25
+        },
+        "ecp_calibrated_convex": {
+          "summary": {
+            "exp1_c1_h0": 0.43918796992481207,
+            "exp1_c1_h1": 0.016497959522330737,
+            "exp1_c1_h2": 0.266,
+            "exp1_c1_h3": 0.2797361140234106,
+            "exp1_c1_h4": 0.28166753274926176,
+            "exp1_c1_h5": 0.017823275629506953,
+            "exp1_c1_h6": 0.01,
+            "exp1_c1_h7": 0.01
+          },
+          "singular_nodes": [
+            "exp1_c1_h0",
+            "exp1_c1_h1",
+            "exp1_c1_h5",
+            "exp1_c1_h6",
+            "exp1_c1_h7"
+          ],
+          "double_pole_nodes": [],
+          "breakdowns": {
+            "exp1_c1_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "residue_penalty": 0.02481203007518797,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.43918796992481207,
+              "confidence": 0.43918796992481207,
+              "pole_order": 1,
+              "path_count": 0
+            },
+            "exp1_c1_h1": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.0867869361659557,
+              "residue_penalty": 0.000859427710860404,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.016497959522330737,
+              "confidence": 0.016497959522330737,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c1_h2": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.266,
+              "confidence": 0.266,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c1_h3": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.07868057011705291,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.2797361140234106,
+              "confidence": 0.2797361140234106,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c1_h4": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.08833766374630879,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.28166753274926176,
+              "confidence": 0.28166753274926176,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c1_h5": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.09155216226731633,
+              "residue_penalty": 0.00048715682395631245,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.017823275629506953,
+              "confidence": 0.017823275629506953,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c1_h6": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0004225795328879849,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.0015774204671120153,
+              "confidence": 0.01,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c1_h7": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0003665310487974066,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.0016334689512025934,
+              "confidence": 0.01,
+              "pole_order": 1,
+              "path_count": 1
+            }
+          },
+          "pole_sources": {
+            "exp1_c1_h0": [
+              "position_boundary"
+            ],
+            "exp1_c1_h1": [
+              "zero_evidence"
+            ],
+            "exp1_c1_h2": [],
+            "exp1_c1_h3": [],
+            "exp1_c1_h4": [],
+            "exp1_c1_h5": [
+              "zero_evidence"
+            ],
+            "exp1_c1_h6": [
+              "zero_evidence"
+            ],
+            "exp1_c1_h7": [
+              "zero_evidence"
+            ]
+          },
+          "final_confidence": 0.01,
+          "floor_fraction": 0.25
+        },
+        "ecp_soft_residue_convex": {
+          "summary": {
+            "exp1_c1_h0": 0.43546992481203006,
+            "exp1_c1_h1": 0.019364486154060636,
+            "exp1_c1_h2": 0.25,
+            "exp1_c1_h3": 0.26598697606133764,
+            "exp1_c1_h4": 0.2684989583703139,
+            "exp1_c1_h5": 0.020600082455481204,
+            "exp1_c1_h6": 0.01,
+            "exp1_c1_h7": 0.01
+          },
+          "singular_nodes": [
+            "exp1_c1_h0",
+            "exp1_c1_h1",
+            "exp1_c1_h5",
+            "exp1_c1_h6",
+            "exp1_c1_h7"
+          ],
+          "double_pole_nodes": [],
+          "breakdowns": {
+            "exp1_c1_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "residue_penalty": 0.06203007518796992,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.43546992481203006,
+              "confidence": 0.43546992481203006,
+              "pole_order": 1,
+              "path_count": 0
+            },
+            "exp1_c1_h1": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.08605222172484658,
+              "residue_penalty": 0.00214856927715101,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.019364486154060636,
+              "confidence": 0.019364486154060636,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c1_h2": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.25,
+              "confidence": 0.25,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c1_h3": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.07394790424535048,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.26598697606133764,
+              "confidence": 0.26598697606133764,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c1_h4": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.08399583348125561,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.2684989583703139,
+              "confidence": 0.2684989583703139,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c1_h5": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.08727189806148794,
+              "residue_penalty": 0.001217892059890781,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.020600082455481204,
+              "confidence": 0.020600082455481204,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c1_h6": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0010564488322199622,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.0014435511677800379,
+              "confidence": 0.01,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c1_h7": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0009163276219935165,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.0015836723780064837,
+              "confidence": 0.01,
+              "pole_order": 1,
+              "path_count": 1
+            }
+          },
+          "pole_sources": {
+            "exp1_c1_h0": [
+              "position_boundary"
+            ],
+            "exp1_c1_h1": [
+              "zero_evidence"
+            ],
+            "exp1_c1_h2": [],
+            "exp1_c1_h3": [],
+            "exp1_c1_h4": [],
+            "exp1_c1_h5": [
+              "zero_evidence"
+            ],
+            "exp1_c1_h6": [
+              "zero_evidence"
+            ],
+            "exp1_c1_h7": [
+              "zero_evidence"
+            ]
+          },
+          "final_confidence": 0.01,
+          "floor_fraction": 0.25
+        },
+        "ecp_no_residue_convex": {
+          "summary": {
+            "exp1_c1_h0": 0.464,
+            "exp1_c1_h1": 0.018337997002922202,
+            "exp1_c1_h2": 0.266,
+            "exp1_c1_h3": 0.2797361140234106,
+            "exp1_c1_h4": 0.28166753274926176,
+            "exp1_c1_h5": 0.018310432453463265,
+            "exp1_c1_h6": 0.01,
+            "exp1_c1_h7": 0.01
+          },
+          "singular_nodes": [
+            "exp1_c1_h0",
+            "exp1_c1_h1",
+            "exp1_c1_h5",
+            "exp1_c1_h6",
+            "exp1_c1_h7"
+          ],
+          "double_pole_nodes": [],
+          "breakdowns": {
+            "exp1_c1_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.464,
+              "confidence": 0.464,
+              "pole_order": 1,
+              "path_count": 0
+            },
+            "exp1_c1_h1": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.09168998501461101,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.018337997002922202,
+              "confidence": 0.018337997002922202,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c1_h2": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.266,
+              "confidence": 0.266,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c1_h3": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.07868057011705291,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.2797361140234106,
+              "confidence": 0.2797361140234106,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c1_h4": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.08833766374630879,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.28166753274926176,
+              "confidence": 0.28166753274926176,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c1_h5": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.09155216226731633,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.018310432453463265,
+              "confidence": 0.018310432453463265,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c1_h6": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.002,
+              "confidence": 0.01,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c1_h7": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.002,
+              "confidence": 0.01,
+              "pole_order": 1,
+              "path_count": 1
+            }
+          },
+          "pole_sources": {
+            "exp1_c1_h0": [
+              "position_boundary"
+            ],
+            "exp1_c1_h1": [
+              "zero_evidence"
+            ],
+            "exp1_c1_h2": [],
+            "exp1_c1_h3": [],
+            "exp1_c1_h4": [],
+            "exp1_c1_h5": [
+              "zero_evidence"
+            ],
+            "exp1_c1_h6": [
+              "zero_evidence"
+            ],
+            "exp1_c1_h7": [
+              "zero_evidence"
+            ]
+          },
+          "final_confidence": 0.01,
+          "floor_fraction": 0.25
+        },
+        "pole_aware_posthoc": {
+          "summary": {
+            "exp1_c1_h0": 0.43400000000000005,
+            "exp1_c1_h1": 0.01,
+            "exp1_c1_h2": 0.266,
+            "exp1_c1_h3": 0.2797361140234106,
+            "exp1_c1_h4": 0.28166753274926176,
+            "exp1_c1_h5": 0.01,
+            "exp1_c1_h6": 0.01,
+            "exp1_c1_h7": 0.01
+          },
+          "breakdowns": {
+            "exp1_c1_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "structural": 0.464,
+              "position_penalty_applied": 0.03,
+              "zero_evidence_penalty_applied": 0.0,
+              "confidence": 0.43400000000000005,
+              "pole_sources": [
+                "position_boundary"
+              ],
+              "evidence_count": 1
+            },
+            "exp1_c1_h1": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.09168998501461101,
+              "structural": 0.018337997002922202,
+              "position_penalty_applied": 0.0,
+              "zero_evidence_penalty_applied": 0.35,
+              "confidence": 0.01,
+              "pole_sources": [
+                "zero_evidence"
+              ],
+              "evidence_count": 0
+            },
+            "exp1_c1_h2": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "structural": 0.266,
+              "position_penalty_applied": 0.0,
+              "zero_evidence_penalty_applied": 0.0,
+              "confidence": 0.266,
+              "pole_sources": [],
+              "evidence_count": 1
+            },
+            "exp1_c1_h3": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.07868057011705291,
+              "structural": 0.2797361140234106,
+              "position_penalty_applied": 0.0,
+              "zero_evidence_penalty_applied": 0.0,
+              "confidence": 0.2797361140234106,
+              "pole_sources": [],
+              "evidence_count": 1
+            },
+            "exp1_c1_h4": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.08833766374630879,
+              "structural": 0.28166753274926176,
+              "position_penalty_applied": 0.0,
+              "zero_evidence_penalty_applied": 0.0,
+              "confidence": 0.28166753274926176,
+              "pole_sources": [],
+              "evidence_count": 1
+            },
+            "exp1_c1_h5": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.09155216226731633,
+              "structural": 0.018310432453463265,
+              "position_penalty_applied": 0.0,
+              "zero_evidence_penalty_applied": 0.35,
+              "confidence": 0.01,
+              "pole_sources": [
+                "zero_evidence"
+              ],
+              "evidence_count": 0
+            },
+            "exp1_c1_h6": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.01,
+              "structural": 0.002,
+              "position_penalty_applied": 0.0,
+              "zero_evidence_penalty_applied": 0.35,
+              "confidence": 0.01,
+              "pole_sources": [
+                "zero_evidence"
+              ],
+              "evidence_count": 0
+            },
+            "exp1_c1_h7": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.01,
+              "structural": 0.002,
+              "position_penalty_applied": 0.0,
+              "zero_evidence_penalty_applied": 0.35,
+              "confidence": 0.01,
+              "pole_sources": [
+                "zero_evidence"
+              ],
+              "evidence_count": 0
+            }
+          },
+          "final_confidence": 0.01,
+          "floor_fraction": 0.5,
+          "note": "Posthoc experiment-level pole-aware score; not part of upstream ecp 0.1.0 API."
+        }
+      }
+    },
+    {
+      "chain_idx": 2,
+      "topic": "evidence retrieval quality in open-domain multi-hop question answering",
+      "n_hops": 7,
+      "dropped_evidence_positions": [
+        1,
+        4
+      ],
+      "edges": [
+        {
+          "source_id": "exp1_c2_h0",
+          "target_id": "exp1_c2_h1",
+          "weight": 0.72
+        },
+        {
+          "source_id": "exp1_c2_h1",
+          "target_id": "exp1_c2_h2",
+          "weight": 0.605
+        },
+        {
+          "source_id": "exp1_c2_h2",
+          "target_id": "exp1_c2_h3",
+          "weight": 0.57
+        },
+        {
+          "source_id": "exp1_c2_h3",
+          "target_id": "exp1_c2_h4",
+          "weight": 0.535
+        },
+        {
+          "source_id": "exp1_c2_h4",
+          "target_id": "exp1_c2_h5",
+          "weight": 0.49999999999999994
+        },
+        {
+          "source_id": "exp1_c2_h5",
+          "target_id": "exp1_c2_h6",
+          "weight": 0.5449999999999999
+        }
+      ],
+      "hop_records": [
+        {
+          "hop": 0,
+          "node_id": "exp1_c2_h0",
+          "statement": "A multi-hop answer begins with a retrieved public evidence item about evidence retrieval quality in open-domain multi-hop question answering.",
+          "evidence_count": 1,
+          "base_score": 0.33,
+          "confidence": 0.43918796992481207,
+          "original_confidence": 0.08187969924812033,
+          "recommended_confidence": 0.43918796992481207,
+          "pole_aware_posthoc_confidence": 0.43400000000000005,
+          "pole_order": 1,
+          "pole_sources": [
+            "position_boundary"
+          ],
+          "breakdown": {
+            "base_score": 0.33,
+            "ladder_propagation": 1.0,
+            "residue_penalty": 0.24812030075187969,
+            "laurent_correction": 0.0,
+            "raw_confidence": 0.08187969924812033,
+            "confidence": 0.08187969924812033,
+            "pole_order": 1,
+            "path_count": 0
+          }
+        },
+        {
+          "hop": 1,
+          "node_id": "exp1_c2_h1",
+          "statement": "The next hop depends on whether the previous evidence item directly supports the intermediate claim.",
+          "evidence_count": 0,
+          "base_score": 0.0,
+          "confidence": 0.019931456744504226,
+          "original_confidence": 0.01,
+          "recommended_confidence": 0.019931456744504226,
+          "pole_aware_posthoc_confidence": 0.01,
+          "pole_order": 1,
+          "pole_sources": [
+            "zero_evidence"
+          ],
+          "breakdown": {
+            "base_score": 0.0,
+            "ladder_propagation": 0.022282284511058268,
+            "residue_penalty": 0.008393765557432315,
+            "laurent_correction": 0.0,
+            "raw_confidence": -0.008393765557432315,
+            "confidence": 0.01,
+            "pole_order": 1,
+            "path_count": 1
+          }
+        },
+        {
+          "hop": 2,
+          "node_id": "exp1_c2_h2",
+          "statement": "A missing or weak citation lowers the reliability of downstream reasoning steps.",
+          "evidence_count": 1,
+          "base_score": 0.33,
+          "confidence": 0.266,
+          "original_confidence": 0.01,
+          "recommended_confidence": 0.266,
+          "pole_aware_posthoc_confidence": 0.266,
+          "pole_order": 0,
+          "pole_sources": [],
+          "breakdown": {
+            "base_score": 0.33,
+            "ladder_propagation": 0.01,
+            "residue_penalty": 0.0,
+            "laurent_correction": 0.0,
+            "raw_confidence": 0.0033000000000000004,
+            "confidence": 0.01,
+            "pole_order": 0,
+            "path_count": 1
+          }
+        },
+        {
+          "hop": 3,
+          "node_id": "exp1_c2_h3",
+          "statement": "Confidence should decay when the chain grows longer or when an unsupported hop appears.",
+          "evidence_count": 1,
+          "base_score": 0.33,
+          "confidence": 0.2806546538614845,
+          "original_confidence": 0.01,
+          "recommended_confidence": 0.2806546538614845,
+          "pole_aware_posthoc_confidence": 0.2806546538614845,
+          "pole_order": 0,
+          "pole_sources": [],
+          "breakdown": {
+            "base_score": 0.33,
+            "ladder_propagation": 0.01,
+            "residue_penalty": 0.0,
+            "laurent_correction": 0.0,
+            "raw_confidence": 0.0033000000000000004,
+            "confidence": 0.01,
+            "pole_order": 0,
+            "path_count": 1
+          }
+        },
+        {
+          "hop": 4,
+          "node_id": "exp1_c2_h4",
+          "statement": "A calibrated system should assign lower confidence to answers that depend on fragile intermediate evidence.",
+          "evidence_count": 0,
+          "base_score": 0.0,
+          "confidence": 0.018202414419564637,
+          "original_confidence": 0.01,
+          "recommended_confidence": 0.018202414419564637,
+          "pole_aware_posthoc_confidence": 0.01,
+          "pole_order": 1,
+          "pole_sources": [
+            "zero_evidence"
+          ],
+          "breakdown": {
+            "base_score": 0.0,
+            "ladder_propagation": 0.01,
+            "residue_penalty": 0.00510794612051225,
+            "laurent_correction": 0.0,
+            "raw_confidence": -0.00510794612051225,
+            "confidence": 0.01,
+            "pole_order": 1,
+            "path_count": 1
+          }
+        },
+        {
+          "hop": 5,
+          "node_id": "exp1_c2_h5",
+          "statement": "The final confidence should reflect both direct evidence quality and upstream propagation reliability.",
+          "evidence_count": 1,
+          "base_score": 0.33,
+          "confidence": 0.266,
+          "original_confidence": 0.01,
+          "recommended_confidence": 0.266,
+          "pole_aware_posthoc_confidence": 0.266,
+          "pole_order": 0,
+          "pole_sources": [],
+          "breakdown": {
+            "base_score": 0.33,
+            "ladder_propagation": 0.01,
+            "residue_penalty": 0.0,
+            "laurent_correction": 0.0,
+            "raw_confidence": 0.0033000000000000004,
+            "confidence": 0.01,
+            "pole_order": 0,
+            "path_count": 1
+          }
+        },
+        {
+          "hop": 6,
+          "node_id": "exp1_c2_h6",
+          "statement": "A multi-hop answer begins with a retrieved public evidence item about evidence retrieval quality in open-domain multi-hop question answering.",
+          "evidence_count": 1,
+          "base_score": 0.33,
+          "confidence": 0.2853645382167629,
+          "original_confidence": 0.01,
+          "recommended_confidence": 0.2853645382167629,
+          "pole_aware_posthoc_confidence": 0.2853645382167629,
+          "pole_order": 0,
+          "pole_sources": [],
+          "breakdown": {
+            "base_score": 0.33,
+            "ladder_propagation": 0.01,
+            "residue_penalty": 0.0,
+            "laurent_correction": 0.0,
+            "raw_confidence": 0.0033000000000000004,
+            "confidence": 0.01,
+            "pole_order": 0,
+            "path_count": 1
+          }
+        }
+      ],
+      "hop_confidences": [
+        0.43918796992481207,
+        0.019931456744504226,
+        0.266,
+        0.2806546538614845,
+        0.018202414419564637,
+        0.266,
+        0.2853645382167629
+      ],
+      "baselines": {
+        "self_confidence_final": 0.55,
+        "mean_evidence": 0.55,
+        "edge_product": 0.03619786994999999,
+        "depth_decay_090": 0.29229255000000004
+      },
+      "ecp_variants": {
+        "ecp_original_multiplicative": {
+          "summary": {
+            "exp1_c2_h0": 0.08187969924812033,
+            "exp1_c2_h1": 0.01,
+            "exp1_c2_h2": 0.01,
+            "exp1_c2_h3": 0.01,
+            "exp1_c2_h4": 0.01,
+            "exp1_c2_h5": 0.01,
+            "exp1_c2_h6": 0.01
+          },
+          "singular_nodes": [
+            "exp1_c2_h0",
+            "exp1_c2_h1",
+            "exp1_c2_h4"
+          ],
+          "double_pole_nodes": [],
+          "breakdowns": {
+            "exp1_c2_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "residue_penalty": 0.24812030075187969,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.08187969924812033,
+              "confidence": 0.08187969924812033,
+              "pole_order": 1,
+              "path_count": 0
+            },
+            "exp1_c2_h1": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.022282284511058268,
+              "residue_penalty": 0.008393765557432315,
+              "laurent_correction": 0.0,
+              "raw_confidence": -0.008393765557432315,
+              "confidence": 0.01,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c2_h2": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.0033000000000000004,
+              "confidence": 0.01,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c2_h3": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.0033000000000000004,
+              "confidence": 0.01,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c2_h4": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.00510794612051225,
+              "laurent_correction": 0.0,
+              "raw_confidence": -0.00510794612051225,
+              "confidence": 0.01,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c2_h5": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.0033000000000000004,
+              "confidence": 0.01,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c2_h6": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.0033000000000000004,
+              "confidence": 0.01,
+              "pole_order": 0,
+              "path_count": 1
+            }
+          },
+          "pole_sources": {
+            "exp1_c2_h0": [
+              "position_boundary"
+            ],
+            "exp1_c2_h1": [
+              "zero_evidence"
+            ],
+            "exp1_c2_h2": [],
+            "exp1_c2_h3": [],
+            "exp1_c2_h4": [
+              "zero_evidence"
+            ],
+            "exp1_c2_h5": [],
+            "exp1_c2_h6": []
+          },
+          "final_confidence": 0.01,
+          "floor_fraction": 0.8571428571428571
+        },
+        "ecp_original_convex": {
+          "summary": {
+            "exp1_c2_h0": 0.3163796992481203,
+            "exp1_c2_h1": 0.021740466589445347,
+            "exp1_c2_h2": 0.21800000000000003,
+            "exp1_c2_h3": 0.24297154279276065,
+            "exp1_c2_h4": 0.02928411574688805,
+            "exp1_c2_h5": 0.21883117912840286,
+            "exp1_c2_h6": 0.2531456265059311
+          },
+          "singular_nodes": [
+            "exp1_c2_h0",
+            "exp1_c2_h1",
+            "exp1_c2_h4"
+          ],
+          "double_pole_nodes": [],
+          "breakdowns": {
+            "exp1_c2_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "residue_penalty": 0.24812030075187969,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.3163796992481203,
+              "confidence": 0.3163796992481203,
+              "pole_order": 1,
+              "path_count": 0
+            },
+            "exp1_c2_h1": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.08609780613393618,
+              "residue_penalty": 0.008393765557432315,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.021740466589445347,
+              "confidence": 0.021740466589445347,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c2_h2": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.21800000000000003,
+              "confidence": 0.21800000000000003,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c2_h3": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.08134726512217323,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.24297154279276065,
+              "confidence": 0.24297154279276065,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c2_h4": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.098263033906858,
+              "residue_penalty": 0.00510794612051225,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.02928411574688805,
+              "confidence": 0.02928411574688805,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c2_h5": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.012374797509722393,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.21883117912840286,
+              "confidence": 0.21883117912840286,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c2_h6": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.1104160757312316,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.2531456265059311,
+              "confidence": 0.2531456265059311,
+              "pole_order": 0,
+              "path_count": 1
+            }
+          },
+          "pole_sources": {
+            "exp1_c2_h0": [
+              "position_boundary"
+            ],
+            "exp1_c2_h1": [
+              "zero_evidence"
+            ],
+            "exp1_c2_h2": [],
+            "exp1_c2_h3": [],
+            "exp1_c2_h4": [
+              "zero_evidence"
+            ],
+            "exp1_c2_h5": [],
+            "exp1_c2_h6": []
+          },
+          "final_confidence": 0.2531456265059311,
+          "floor_fraction": 0.0
+        },
+        "ecp_calibrated_convex": {
+          "summary": {
+            "exp1_c2_h0": 0.43918796992481207,
+            "exp1_c2_h1": 0.019931456744504226,
+            "exp1_c2_h2": 0.266,
+            "exp1_c2_h3": 0.2806546538614845,
+            "exp1_c2_h4": 0.018202414419564637,
+            "exp1_c2_h5": 0.266,
+            "exp1_c2_h6": 0.2853645382167629
+          },
+          "singular_nodes": [
+            "exp1_c2_h0",
+            "exp1_c2_h1",
+            "exp1_c2_h4"
+          ],
+          "double_pole_nodes": [],
+          "breakdowns": {
+            "exp1_c2_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "residue_penalty": 0.02481203007518797,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.43918796992481207,
+              "confidence": 0.43918796992481207,
+              "pole_order": 1,
+              "path_count": 0
+            },
+            "exp1_c2_h1": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.10385416650123729,
+              "residue_penalty": 0.0008393765557432316,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.019931456744504226,
+              "confidence": 0.019931456744504226,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c2_h2": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.266,
+              "confidence": 0.266,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c2_h3": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.0832732693074225,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.2806546538614845,
+              "confidence": 0.2806546538614845,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c2_h4": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.0935660451580793,
+              "residue_penalty": 0.000510794612051225,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.018202414419564637,
+              "confidence": 0.018202414419564637,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c2_h5": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.266,
+              "confidence": 0.266,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c2_h6": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.10682269108381444,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.2853645382167629,
+              "confidence": 0.2853645382167629,
+              "pole_order": 0,
+              "path_count": 1
+            }
+          },
+          "pole_sources": {
+            "exp1_c2_h0": [
+              "position_boundary"
+            ],
+            "exp1_c2_h1": [
+              "zero_evidence"
+            ],
+            "exp1_c2_h2": [],
+            "exp1_c2_h3": [],
+            "exp1_c2_h4": [
+              "zero_evidence"
+            ],
+            "exp1_c2_h5": [],
+            "exp1_c2_h6": []
+          },
+          "final_confidence": 0.2853645382167629,
+          "floor_fraction": 0.0
+        },
+        "ecp_soft_residue_convex": {
+          "summary": {
+            "exp1_c2_h0": 0.43546992481203006,
+            "exp1_c2_h1": 0.023645300000833192,
+            "exp1_c2_h2": 0.25,
+            "exp1_c2_h3": 0.26706608771321017,
+            "exp1_c2_h4": 0.02098196880818126,
+            "exp1_c2_h5": 0.25,
+            "exp1_c2_h6": 0.2725993165140541
+          },
+          "singular_nodes": [
+            "exp1_c2_h0",
+            "exp1_c2_h1",
+            "exp1_c2_h4"
+          ],
+          "double_pole_nodes": [],
+          "breakdowns": {
+            "exp1_c2_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "residue_penalty": 0.06203007518796992,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.43546992481203006,
+              "confidence": 0.43546992481203006,
+              "pole_order": 1,
+              "path_count": 0
+            },
+            "exp1_c2_h1": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.10297496556076509,
+              "residue_penalty": 0.0020984413893580787,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.023645300000833192,
+              "confidence": 0.023645300000833192,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c2_h2": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.25,
+              "confidence": 0.25,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c2_h3": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.07826435085284068,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.26706608771321017,
+              "confidence": 0.26706608771321017,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c2_h4": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.0890358213532373,
+              "residue_penalty": 0.0012769865301280625,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.02098196880818126,
+              "confidence": 0.02098196880818126,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c2_h5": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.25,
+              "confidence": 0.25,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c2_h6": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.10039726605621657,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.2725993165140541,
+              "confidence": 0.2725993165140541,
+              "pole_order": 0,
+              "path_count": 1
+            }
+          },
+          "pole_sources": {
+            "exp1_c2_h0": [
+              "position_boundary"
+            ],
+            "exp1_c2_h1": [
+              "zero_evidence"
+            ],
+            "exp1_c2_h2": [],
+            "exp1_c2_h3": [],
+            "exp1_c2_h4": [
+              "zero_evidence"
+            ],
+            "exp1_c2_h5": [],
+            "exp1_c2_h6": []
+          },
+          "final_confidence": 0.2725993165140541,
+          "floor_fraction": 0.0
+        },
+        "ecp_no_residue_convex": {
+          "summary": {
+            "exp1_c2_h0": 0.464,
+            "exp1_c2_h1": 0.021944286527166873,
+            "exp1_c2_h2": 0.266,
+            "exp1_c2_h3": 0.2806546538614845,
+            "exp1_c2_h4": 0.01871320903161586,
+            "exp1_c2_h5": 0.266,
+            "exp1_c2_h6": 0.2853645382167629
+          },
+          "singular_nodes": [
+            "exp1_c2_h0",
+            "exp1_c2_h1",
+            "exp1_c2_h4"
+          ],
+          "double_pole_nodes": [],
+          "breakdowns": {
+            "exp1_c2_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.464,
+              "confidence": 0.464,
+              "pole_order": 1,
+              "path_count": 0
+            },
+            "exp1_c2_h1": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.10972143263583435,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.021944286527166873,
+              "confidence": 0.021944286527166873,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c2_h2": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.266,
+              "confidence": 0.266,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c2_h3": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.0832732693074225,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.2806546538614845,
+              "confidence": 0.2806546538614845,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c2_h4": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.0935660451580793,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.01871320903161586,
+              "confidence": 0.01871320903161586,
+              "pole_order": 1,
+              "path_count": 1
+            },
+            "exp1_c2_h5": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.266,
+              "confidence": 0.266,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c2_h6": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.10682269108381444,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.2853645382167629,
+              "confidence": 0.2853645382167629,
+              "pole_order": 0,
+              "path_count": 1
+            }
+          },
+          "pole_sources": {
+            "exp1_c2_h0": [
+              "position_boundary"
+            ],
+            "exp1_c2_h1": [
+              "zero_evidence"
+            ],
+            "exp1_c2_h2": [],
+            "exp1_c2_h3": [],
+            "exp1_c2_h4": [
+              "zero_evidence"
+            ],
+            "exp1_c2_h5": [],
+            "exp1_c2_h6": []
+          },
+          "final_confidence": 0.2853645382167629,
+          "floor_fraction": 0.0
+        },
+        "pole_aware_posthoc": {
+          "summary": {
+            "exp1_c2_h0": 0.43400000000000005,
+            "exp1_c2_h1": 0.01,
+            "exp1_c2_h2": 0.266,
+            "exp1_c2_h3": 0.2806546538614845,
+            "exp1_c2_h4": 0.01,
+            "exp1_c2_h5": 0.266,
+            "exp1_c2_h6": 0.2853645382167629
+          },
+          "breakdowns": {
+            "exp1_c2_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "structural": 0.464,
+              "position_penalty_applied": 0.03,
+              "zero_evidence_penalty_applied": 0.0,
+              "confidence": 0.43400000000000005,
+              "pole_sources": [
+                "position_boundary"
+              ],
+              "evidence_count": 1
+            },
+            "exp1_c2_h1": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.10972143263583435,
+              "structural": 0.021944286527166873,
+              "position_penalty_applied": 0.0,
+              "zero_evidence_penalty_applied": 0.35,
+              "confidence": 0.01,
+              "pole_sources": [
+                "zero_evidence"
+              ],
+              "evidence_count": 0
+            },
+            "exp1_c2_h2": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "structural": 0.266,
+              "position_penalty_applied": 0.0,
+              "zero_evidence_penalty_applied": 0.0,
+              "confidence": 0.266,
+              "pole_sources": [],
+              "evidence_count": 1
+            },
+            "exp1_c2_h3": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.0832732693074225,
+              "structural": 0.2806546538614845,
+              "position_penalty_applied": 0.0,
+              "zero_evidence_penalty_applied": 0.0,
+              "confidence": 0.2806546538614845,
+              "pole_sources": [],
+              "evidence_count": 1
+            },
+            "exp1_c2_h4": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.0935660451580793,
+              "structural": 0.01871320903161586,
+              "position_penalty_applied": 0.0,
+              "zero_evidence_penalty_applied": 0.35,
+              "confidence": 0.01,
+              "pole_sources": [
+                "zero_evidence"
+              ],
+              "evidence_count": 0
+            },
+            "exp1_c2_h5": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "structural": 0.266,
+              "position_penalty_applied": 0.0,
+              "zero_evidence_penalty_applied": 0.0,
+              "confidence": 0.266,
+              "pole_sources": [],
+              "evidence_count": 1
+            },
+            "exp1_c2_h6": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.10682269108381444,
+              "structural": 0.2853645382167629,
+              "position_penalty_applied": 0.0,
+              "zero_evidence_penalty_applied": 0.0,
+              "confidence": 0.2853645382167629,
+              "pole_sources": [],
+              "evidence_count": 1
+            }
+          },
+          "final_confidence": 0.2853645382167629,
+          "floor_fraction": 0.2857142857142857,
+          "note": "Posthoc experiment-level pole-aware score; not part of upstream ecp 0.1.0 API."
+        }
+      }
+    },
+    {
+      "chain_idx": 3,
+      "topic": "evidence retrieval quality in open-domain multi-hop question answering",
+      "n_hops": 4,
+      "dropped_evidence_positions": [
+        3
+      ],
+      "edges": [
+        {
+          "source_id": "exp1_c3_h0",
+          "target_id": "exp1_c3_h1",
+          "weight": 0.72
+        },
+        {
+          "source_id": "exp1_c3_h1",
+          "target_id": "exp1_c3_h2",
+          "weight": 0.605
+        },
+        {
+          "source_id": "exp1_c3_h2",
+          "target_id": "exp1_c3_h3",
+          "weight": 0.57
+        }
+      ],
+      "hop_records": [
+        {
+          "hop": 0,
+          "node_id": "exp1_c3_h0",
+          "statement": "A multi-hop answer begins with a retrieved public evidence item about evidence retrieval quality in open-domain multi-hop question answering.",
+          "evidence_count": 1,
+          "base_score": 0.33,
+          "confidence": 0.43918796992481207,
+          "original_confidence": 0.08187969924812033,
+          "recommended_confidence": 0.43918796992481207,
+          "pole_aware_posthoc_confidence": 0.43400000000000005,
+          "pole_order": 1,
+          "pole_sources": [
+            "position_boundary"
+          ],
+          "breakdown": {
+            "base_score": 0.33,
+            "ladder_propagation": 1.0,
+            "residue_penalty": 0.24812030075187969,
+            "laurent_correction": 0.0,
+            "raw_confidence": 0.08187969924812033,
+            "confidence": 0.08187969924812033,
+            "pole_order": 1,
+            "path_count": 0
+          }
+        },
+        {
+          "hop": 1,
+          "node_id": "exp1_c3_h1",
+          "statement": "The next hop depends on whether the previous evidence item directly supports the intermediate claim.",
+          "evidence_count": 1,
+          "base_score": 0.33,
+          "confidence": 0.2905289736111157,
+          "original_confidence": 0.01,
+          "recommended_confidence": 0.2905289736111157,
+          "pole_aware_posthoc_confidence": 0.2920277343609048,
+          "pole_order": 0,
+          "pole_sources": [],
+          "breakdown": {
+            "base_score": 0.33,
+            "ladder_propagation": 0.029476691729323316,
+            "residue_penalty": 0.0,
+            "laurent_correction": 0.0,
+            "raw_confidence": 0.009727308270676695,
+            "confidence": 0.01,
+            "pole_order": 0,
+            "path_count": 1
+          }
+        },
+        {
+          "hop": 2,
+          "node_id": "exp1_c3_h2",
+          "statement": "A missing or weak citation lowers the reliability of downstream reasoning steps.",
+          "evidence_count": 1,
+          "base_score": 0.33,
+          "confidence": 0.2841346850724893,
+          "original_confidence": 0.01,
+          "recommended_confidence": 0.2841346850724893,
+          "pole_aware_posthoc_confidence": 0.2842385544915043,
+          "pole_order": 0,
+          "pole_sources": [],
+          "breakdown": {
+            "base_score": 0.33,
+            "ladder_propagation": 0.01,
+            "residue_penalty": 0.0,
+            "laurent_correction": 0.0,
+            "raw_confidence": 0.0033000000000000004,
+            "confidence": 0.01,
+            "pole_order": 0,
+            "path_count": 1
+          }
+        },
+        {
+          "hop": 3,
+          "node_id": "exp1_c3_h3",
+          "statement": "Confidence should decay when the chain grows longer or when an unsupported hop appears.",
+          "evidence_count": 0,
+          "base_score": 0.0,
+          "confidence": 0.02157122776510679,
+          "original_confidence": 0.01,
+          "recommended_confidence": 0.02157122776510679,
+          "pole_aware_posthoc_confidence": 0.01,
+          "pole_order": 1,
+          "pole_sources": [
+            "zero_evidence"
+          ],
+          "breakdown": {
+            "base_score": 0.0,
+            "ladder_propagation": 0.01,
+            "residue_penalty": 0.003665310487974066,
+            "laurent_correction": 0.0,
+            "raw_confidence": -0.003665310487974066,
+            "confidence": 0.01,
+            "pole_order": 1,
+            "path_count": 1
+          }
+        }
+      ],
+      "hop_confidences": [
+        0.43918796992481207,
+        0.2905289736111157,
+        0.2841346850724893,
+        0.02157122776510679
+      ],
+      "baselines": {
+        "self_confidence_final": 0.0,
+        "mean_evidence": 0.55,
+        "edge_product": 0.24829199999999998,
+        "depth_decay_090": 0.0
+      },
+      "ecp_variants": {
+        "ecp_original_multiplicative": {
+          "summary": {
+            "exp1_c3_h0": 0.08187969924812033,
+            "exp1_c3_h1": 0.01,
+            "exp1_c3_h2": 0.01,
+            "exp1_c3_h3": 0.01
+          },
+          "singular_nodes": [
+            "exp1_c3_h0",
+            "exp1_c3_h3"
+          ],
+          "double_pole_nodes": [],
+          "breakdowns": {
+            "exp1_c3_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "residue_penalty": 0.24812030075187969,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.08187969924812033,
+              "confidence": 0.08187969924812033,
+              "pole_order": 1,
+              "path_count": 0
+            },
+            "exp1_c3_h1": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.029476691729323316,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.009727308270676695,
+              "confidence": 0.01,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c3_h2": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.0033000000000000004,
+              "confidence": 0.01,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c3_h3": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.01,
+              "residue_penalty": 0.003665310487974066,
+              "laurent_correction": 0.0,
+              "raw_confidence": -0.003665310487974066,
+              "confidence": 0.01,
+              "pole_order": 1,
+              "path_count": 1
+            }
+          },
+          "pole_sources": {
+            "exp1_c3_h0": [
+              "position_boundary"
+            ],
+            "exp1_c3_h1": [],
+            "exp1_c3_h2": [],
+            "exp1_c3_h3": [
+              "zero_evidence"
+            ]
+          },
+          "final_confidence": 0.01,
+          "floor_fraction": 0.75
+        },
+        "ecp_original_convex": {
+          "summary": {
+            "exp1_c3_h0": 0.3163796992481203,
+            "exp1_c3_h1": 0.2543638421052632,
+            "exp1_c3_h2": 0.2525858627005444,
+            "exp1_c3_h3": 0.039974471372254135
+          },
+          "singular_nodes": [
+            "exp1_c3_h0",
+            "exp1_c3_h3"
+          ],
+          "double_pole_nodes": [],
+          "breakdowns": {
+            "exp1_c3_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "residue_penalty": 0.24812030075187969,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.3163796992481203,
+              "confidence": 0.3163796992481203,
+              "pole_order": 1,
+              "path_count": 0
+            },
+            "exp1_c3_h1": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.1138966917293233,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.2543638421052632,
+              "confidence": 0.2543638421052632,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c3_h2": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.10881675057298401,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.2525858627005444,
+              "confidence": 0.2525858627005444,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c3_h3": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.12468509102922344,
+              "residue_penalty": 0.003665310487974066,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.039974471372254135,
+              "confidence": 0.039974471372254135,
+              "pole_order": 1,
+              "path_count": 1
+            }
+          },
+          "pole_sources": {
+            "exp1_c3_h0": [
+              "position_boundary"
+            ],
+            "exp1_c3_h1": [],
+            "exp1_c3_h2": [],
+            "exp1_c3_h3": [
+              "zero_evidence"
+            ]
+          },
+          "final_confidence": 0.039974471372254135,
+          "floor_fraction": 0.0
+        },
+        "ecp_calibrated_convex": {
+          "summary": {
+            "exp1_c3_h0": 0.43918796992481207,
+            "exp1_c3_h1": 0.2905289736111157,
+            "exp1_c3_h2": 0.2841346850724893,
+            "exp1_c3_h3": 0.02157122776510679
+          },
+          "singular_nodes": [
+            "exp1_c3_h0",
+            "exp1_c3_h3"
+          ],
+          "double_pole_nodes": [],
+          "breakdowns": {
+            "exp1_c3_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "residue_penalty": 0.02481203007518797,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.43918796992481207,
+              "confidence": 0.43918796992481207,
+              "pole_order": 1,
+              "path_count": 0
+            },
+            "exp1_c3_h1": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.13264486805557824,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.2905289736111157,
+              "confidence": 0.2905289736111157,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c3_h2": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.10067342536244642,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.2841346850724893,
+              "confidence": 0.2841346850724893,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c3_h3": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.10968879406952098,
+              "residue_penalty": 0.0003665310487974066,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.02157122776510679,
+              "confidence": 0.02157122776510679,
+              "pole_order": 1,
+              "path_count": 1
+            }
+          },
+          "pole_sources": {
+            "exp1_c3_h0": [
+              "position_boundary"
+            ],
+            "exp1_c3_h1": [],
+            "exp1_c3_h2": [],
+            "exp1_c3_h3": [
+              "zero_evidence"
+            ]
+          },
+          "final_confidence": 0.02157122776510679,
+          "floor_fraction": 0.0
+        },
+        "ecp_soft_residue_convex": {
+          "summary": {
+            "exp1_c3_h0": 0.43546992481203006,
+            "exp1_c3_h1": 0.2803804832295117,
+            "exp1_c3_h2": 0.27178919850974625,
+            "exp1_c3_h3": 0.025314392342774186
+          },
+          "singular_nodes": [
+            "exp1_c3_h0",
+            "exp1_c3_h3"
+          ],
+          "double_pole_nodes": [],
+          "breakdowns": {
+            "exp1_c3_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "residue_penalty": 0.06203007518796992,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.43546992481203006,
+              "confidence": 0.43546992481203006,
+              "pole_order": 1,
+              "path_count": 0
+            },
+            "exp1_c3_h1": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.1315219329180468,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.2803804832295117,
+              "confidence": 0.2803804832295117,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c3_h2": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.09715679403898511,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.27178919850974625,
+              "confidence": 0.27178919850974625,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c3_h3": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.10492287985907081,
+              "residue_penalty": 0.0009163276219935165,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.025314392342774186,
+              "confidence": 0.025314392342774186,
+              "pole_order": 1,
+              "path_count": 1
+            }
+          },
+          "pole_sources": {
+            "exp1_c3_h0": [
+              "position_boundary"
+            ],
+            "exp1_c3_h1": [],
+            "exp1_c3_h2": [],
+            "exp1_c3_h3": [
+              "zero_evidence"
+            ]
+          },
+          "final_confidence": 0.025314392342774186,
+          "floor_fraction": 0.0
+        },
+        "ecp_no_residue_convex": {
+          "summary": {
+            "exp1_c3_h0": 0.464,
+            "exp1_c3_h1": 0.2920277343609048,
+            "exp1_c3_h2": 0.2842385544915043,
+            "exp1_c3_h3": 0.021945778469307797
+          },
+          "singular_nodes": [
+            "exp1_c3_h0",
+            "exp1_c3_h3"
+          ],
+          "double_pole_nodes": [],
+          "breakdowns": {
+            "exp1_c3_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.464,
+              "confidence": 0.464,
+              "pole_order": 1,
+              "path_count": 0
+            },
+            "exp1_c3_h1": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.1401386718045238,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.2920277343609048,
+              "confidence": 0.2920277343609048,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c3_h2": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.10119277245752142,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.2842385544915043,
+              "confidence": 0.2842385544915043,
+              "pole_order": 0,
+              "path_count": 1
+            },
+            "exp1_c3_h3": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.10972889234653897,
+              "residue_penalty": 0.0,
+              "laurent_correction": 0.0,
+              "raw_confidence": 0.021945778469307797,
+              "confidence": 0.021945778469307797,
+              "pole_order": 1,
+              "path_count": 1
+            }
+          },
+          "pole_sources": {
+            "exp1_c3_h0": [
+              "position_boundary"
+            ],
+            "exp1_c3_h1": [],
+            "exp1_c3_h2": [],
+            "exp1_c3_h3": [
+              "zero_evidence"
+            ]
+          },
+          "final_confidence": 0.021945778469307797,
+          "floor_fraction": 0.0
+        },
+        "pole_aware_posthoc": {
+          "summary": {
+            "exp1_c3_h0": 0.43400000000000005,
+            "exp1_c3_h1": 0.2920277343609048,
+            "exp1_c3_h2": 0.2842385544915043,
+            "exp1_c3_h3": 0.01
+          },
+          "breakdowns": {
+            "exp1_c3_h0": {
+              "base_score": 0.33,
+              "ladder_propagation": 1.0,
+              "structural": 0.464,
+              "position_penalty_applied": 0.03,
+              "zero_evidence_penalty_applied": 0.0,
+              "confidence": 0.43400000000000005,
+              "pole_sources": [
+                "position_boundary"
+              ],
+              "evidence_count": 1
+            },
+            "exp1_c3_h1": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.1401386718045238,
+              "structural": 0.2920277343609048,
+              "position_penalty_applied": 0.0,
+              "zero_evidence_penalty_applied": 0.0,
+              "confidence": 0.2920277343609048,
+              "pole_sources": [],
+              "evidence_count": 1
+            },
+            "exp1_c3_h2": {
+              "base_score": 0.33,
+              "ladder_propagation": 0.10119277245752142,
+              "structural": 0.2842385544915043,
+              "position_penalty_applied": 0.0,
+              "zero_evidence_penalty_applied": 0.0,
+              "confidence": 0.2842385544915043,
+              "pole_sources": [],
+              "evidence_count": 1
+            },
+            "exp1_c3_h3": {
+              "base_score": 0.0,
+              "ladder_propagation": 0.10972889234653897,
+              "structural": 0.021945778469307797,
+              "position_penalty_applied": 0.0,
+              "zero_evidence_penalty_applied": 0.35,
+              "confidence": 0.01,
+              "pole_sources": [
+                "zero_evidence"
+              ],
+              "evidence_count": 0
+            }
+          },
+          "final_confidence": 0.01,
+          "floor_fraction": 0.25,
+          "note": "Posthoc experiment-level pole-aware score; not part of upstream ecp 0.1.0 API."
+        }
+      }
+    }
+  ],
+  "summary": {
+    "n_chains": 4,
+    "mean_confidence_by_depth": {
+      "0": 0.43918796992481207,
+      "1": 0.15513356140348056,
+      "2": 0.20951397757368168,
+      "3": 0.19398733188333397,
+      "4": 0.1499349735844132,
+      "5": 0.1419116378147535,
+      "6": 0.14768226910838145,
+      "7": 0.01
+    },
+    "mean_drop_after_missing_evidence": 0.23878554794938592,
+    "public_scope": "generic English topics only; no private project or domain-specific unpublished content",
+    "main_score": "ecp_calibrated_convex confidence; original package default is retained as original_confidence"
+  }
+}

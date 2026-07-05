@@ -1,0 +1,141 @@
+{
+  "audits": [
+    {
+      "q_idx": 0,
+      "correct": false,
+      "weak_or_unsupported_hops": 2,
+      "llm_self_confidence": 0.35,
+      "ecp_weak_bridge_gate": 0.0012,
+      "audit_suppression": 0.3488,
+      "answer": ""
+    },
+    {
+      "q_idx": 1,
+      "correct": false,
+      "weak_or_unsupported_hops": 2,
+      "llm_self_confidence": 0.35,
+      "ecp_weak_bridge_gate": 0.0012,
+      "audit_suppression": 0.3488,
+      "answer": ""
+    },
+    {
+      "q_idx": 2,
+      "correct": false,
+      "weak_or_unsupported_hops": 2,
+      "llm_self_confidence": 0.35,
+      "ecp_weak_bridge_gate": 0.0012,
+      "audit_suppression": 0.3488,
+      "answer": ""
+    },
+    {
+      "q_idx": 3,
+      "correct": false,
+      "weak_or_unsupported_hops": 2,
+      "llm_self_confidence": 0.35,
+      "ecp_weak_bridge_gate": 0.0012,
+      "audit_suppression": 0.3488,
+      "answer": ""
+    }
+  ],
+  "summary": {
+    "n_rows": 4,
+    "score_metrics": {
+      "llm_final_self_confidence": {
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 0.12249999999999998,
+        "ece": 0.35,
+        "mean_correct": null,
+        "mean_incorrect": 0.35,
+        "mean_overconfidence_on_wrong": 0.35
+      },
+      "mean_evidence": {
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 0.0625,
+        "ece": 0.25,
+        "mean_correct": null,
+        "mean_incorrect": 0.25,
+        "mean_overconfidence_on_wrong": 0.25
+      },
+      "depth_decay_090": {
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 0.0,
+        "ece": 0.0,
+        "mean_correct": null,
+        "mean_incorrect": 0.0,
+        "mean_overconfidence_on_wrong": 0.0
+      },
+      "ecp_no_residue_convex": {
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 0.0001,
+        "ece": 0.01,
+        "mean_correct": null,
+        "mean_incorrect": 0.01,
+        "mean_overconfidence_on_wrong": 0.01
+      },
+      "ecp_weak_bridge_gate": {
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 1.4399999999999998e-06,
+        "ece": 0.0012,
+        "mean_correct": null,
+        "mean_incorrect": 0.0012,
+        "mean_overconfidence_on_wrong": 0.0012
+      },
+      "ecp_oracle_zero_mask": {
+        "roc_auc": null,
+        "average_precision": null,
+        "brier": 0.0001,
+        "ece": 0.01,
+        "mean_correct": null,
+        "mean_incorrect": 0.01,
+        "mean_overconfidence_on_wrong": 0.01
+      }
+    },
+    "mean_audit_suppression_all": 0.3488,
+    "mean_audit_suppression_wrong": 0.3488,
+    "mean_audit_suppression_weak_chains": 0.3488,
+    "top_suppressed": [
+      {
+        "q_idx": 0,
+        "correct": false,
+        "weak_or_unsupported_hops": 2,
+        "llm_self_confidence": 0.35,
+        "ecp_weak_bridge_gate": 0.0012,
+        "audit_suppression": 0.3488,
+        "answer": ""
+      },
+      {
+        "q_idx": 1,
+        "correct": false,
+        "weak_or_unsupported_hops": 2,
+        "llm_self_confidence": 0.35,
+        "ecp_weak_bridge_gate": 0.0012,
+        "audit_suppression": 0.3488,
+        "answer": ""
+      },
+      {
+        "q_idx": 2,
+        "correct": false,
+        "weak_or_unsupported_hops": 2,
+        "llm_self_confidence": 0.35,
+        "ecp_weak_bridge_gate": 0.0012,
+        "audit_suppression": 0.3488,
+        "answer": ""
+      },
+      {
+        "q_idx": 3,
+        "correct": false,
+        "weak_or_unsupported_hops": 2,
+        "llm_self_confidence": 0.35,
+        "ecp_weak_bridge_gate": 0.0012,
+        "audit_suppression": 0.3488,
+        "answer": ""
+      }
+    ],
+    "main_question": "Does ECP weak-bridge gating reduce LLM self-confidence on risky generated chains?"
+  }
+}

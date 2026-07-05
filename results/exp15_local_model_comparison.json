@@ -1,0 +1,85 @@
+{
+  "rows": [
+    {
+      "model": "qwen25-coder-14b-local:latest",
+      "q_idx": 0,
+      "question": "The author of 'Pride and Prejudice' lived in which country?",
+      "final_answer": "",
+      "correct": false,
+      "answer_f1": 0.0,
+      "llm_final_self_confidence": 0.35,
+      "unsupported_hop_count": 1,
+      "weak_hop_count": 1,
+      "final_self_confidence": 0.0,
+      "mean_evidence": 0.25,
+      "edge_product": 0.25,
+      "depth_decay_090": 0.0,
+      "ecp_calibrated_convex": 0.01,
+      "ecp_no_residue_convex": 0.01,
+      "ecp_weak_bridge_gate": 0.0012,
+      "ecp_oracle_zero_mask": 0.01,
+      "min_interior_bridge_strength": 0.0,
+      "weak_bridge_flag": 1.0
+    },
+    {
+      "model": "qwen25-coder-14b-local:latest",
+      "q_idx": 1,
+      "question": "The city that hosted the 2016 Summer Olympics is in which country?",
+      "final_answer": "",
+      "correct": false,
+      "answer_f1": 0.0,
+      "llm_final_self_confidence": 0.35,
+      "unsupported_hop_count": 1,
+      "weak_hop_count": 1,
+      "final_self_confidence": 0.0,
+      "mean_evidence": 0.25,
+      "edge_product": 0.25,
+      "depth_decay_090": 0.0,
+      "ecp_calibrated_convex": 0.01,
+      "ecp_no_residue_convex": 0.01,
+      "ecp_weak_bridge_gate": 0.0012,
+      "ecp_oracle_zero_mask": 0.01,
+      "min_interior_bridge_strength": 0.0,
+      "weak_bridge_flag": 1.0
+    },
+    {
+      "model": "qwen25-coder-14b-local:latest",
+      "q_idx": 2,
+      "question": "The painter of the Mona Lisa was born in which present-day country?",
+      "final_answer": "",
+      "correct": false,
+      "answer_f1": 0.0,
+      "llm_final_self_confidence": 0.35,
+      "unsupported_hop_count": 1,
+      "weak_hop_count": 1,
+      "final_self_confidence": 0.0,
+      "mean_evidence": 0.25,
+      "edge_product": 0.25,
+      "depth_decay_090": 0.0,
+      "ecp_calibrated_convex": 0.01,
+      "ecp_no_residue_convex": 0.01,
+      "ecp_weak_bridge_gate": 0.0012,
+      "ecp_oracle_zero_mask": 0.01,
+      "min_interior_bridge_strength": 0.0,
+      "weak_bridge_flag": 1.0
+    }
+  ],
+  "summary": {
+    "n_rows": 3,
+    "models": [
+      {
+        "model": "qwen25-coder-14b-local:latest",
+        "n": 3,
+        "accuracy": 0.0,
+        "self_brier": 0.12249999999999998,
+        "ecp_gate_brier": 1.4399999999999998e-06,
+        "ecp_gate_auc": null,
+        "mean_weak_or_unsupported_hops": 2
+      }
+    ],
+    "model_list": [
+      "qwen25-coder-14b-local:latest"
+    ],
+    "question_limit": 3
+  }
+}

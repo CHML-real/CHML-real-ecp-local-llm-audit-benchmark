@@ -1,0 +1,6 @@
+evidence-confidence-propagation>=0.1.0
+requests>=2.31
+matplotlib>=3.8
+numpy>=1.26
+
+plotly>=5.20
